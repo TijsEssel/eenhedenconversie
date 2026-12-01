@@ -1,0 +1,412 @@
+﻿grootheid_id;naam;symbool;QSL;categorie;beschrijving
+aantal_entiteiten;aantal entiteiten;N;;aantal;Dimensie één met telbetekenis.
+variatie;variantie;sigma_2;aantal_entiteiten*aantal_entiteiten^-1;aantal;Gemiddelde van de gekwadrateerde afwijkingen ten opzichte van het gemiddelde in een verdeling.
+standaardafwijking;standaardafwijking;sigma_sd;aantal_entiteiten*aantal_entiteiten^-1;aantal;"Vierkantswortel uit de variantie; maat voor de spreiding rond het gemiddelde."
+gemiddelde_waarde;rekenkundig gemiddelde;mu_gem;aantal_entiteiten;aantal;Som van waarnemingen gedeeld door het aantal waarnemingen.
+aantal_waarnemingen;aantal waarnemingen;n_obs;aantal_entiteiten;aantal;Totaal aantal elementen of metingen in een steekproef of dataset.
+aantal_mogelijkheden;aantal mogelijkheden;N_comb;aantal_entiteiten;aantal;Totaal aantal uitkomsten of combinaties in een telprobleem.
+kans;waarschijnlijkheid;P_k;aantal_entiteiten*aantal_entiteiten^-1;aantal;Kwantitatieve maat tussen 0 en 1 voor de kans dat een gebeurtenis optreedt.
+verwachtingswaarde;verwachtingswaarde;E_x;aantal_entiteiten;aantal;Gewogen gemiddelde van alle mogelijke waarden van een toevalsvariabele.
+correlatiecoefficient;correlatiecoëfficiënt;r_corr;aantal_entiteiten*aantal_entiteiten^-1;aantal;Maat tussen -1 en 1 voor de lineaire samenhang tussen twee variabelen.
+spoor_matrix;spoor van een matrix;tr_A;aantal_entiteiten;aantal;Som van de elementen op de hoofddiagonaal van een vierkante matrix.
+eigenwaarde;eigenwaarde;lambda_eig;aantal_entiteiten;aantal;Scalaire factor waarmee een eigenvector wordt geschaald bij een lineaire transformatie.
+logaritme_waarde;logaritme;log_x;aantal_entiteiten;aantal;Exponent waartoe een grondtal moet worden verheven om een gegeven getal te verkrijgen.
+natuurlijke_logaritme;natuurlijke logaritme;ln_x;aantal_entiteiten;aantal;Logaritme met het getal van Euler (e) als grondtal.
+macht_exponent;exponent;exp_n;aantal_entiteiten;aantal;Aantal keren dat een grondtal met zichzelf wordt vermenigvuldigd (of reële machtsverheffing).
+faculteit_waarde;faculteit;fact_n;aantal_entiteiten;aantal;Product van alle positieve gehele getallen tot en met n.
+binomiale_coefficient;binomiaalcoëfficiënt;binom_nk;aantal_entiteiten;aantal;Aantal manieren om k elementen uit n elementen te kiezen zonder rekening te houden met volgorde.
+geluidsdruk;geluidsdruk;p_g;druk;akoestiek_en_trillingen;Afwijking van de statische omgevingsdruk veroorzaakt door een geluidsgolf.
+geluidsintensiteit;geluidsintensiteit;I_g;vermogen*oppervlakte^-1;akoestiek_en_trillingen;Akoestisch vermogen door een oppervlakte-eenheid loodrecht op de voortplantingsrichting.
+geluidsvermogen;geluidsvermogen;P_g;vermogen;akoestiek_en_trillingen;Totale akoestische energie uitgezonden door een geluidsbron per tijdseenheid.
+akoestische_impedantie;specifieke akoestische impedantie;Z_a;druk*snelheid^-1;akoestiek_en_trillingen;Verhouding tussen geluidsdruk en deeltjessnelheid in een medium.
+geluidsdrukniveau;geluidsdrukniveau;L_p;geluidsdruk*geluidsdruk^-1;akoestiek_en_trillingen;Logaritmische maat voor de effectieve geluidsdruk ten opzichte van een referentiedruk (in dB).
+dempingscoefficient;dempingscoëfficiënt;zeta_d;tijd^-1;akoestiek_en_trillingen;Maat voor de afname van de trillingsamplitude in de tijd bij een gedempte trilling.
+nagalmduur;nagalmduur;T_60;tijd;akoestiek_en_trillingen;Tijd waarin het geluidsdrukniveau in een ruimte met 60 dB afneemt na uitschakelen van de bron.
+deeltjessnelheid_akoestisch;akoestische deeltjessnelheid;u_g;snelheid;akoestiek_en_trillingen;Snelheid waarmee een volume-element van het medium heen en weer trilt rond zijn evenwichtspunt.
+aantal_atomen;aantal atomen;;aantal_entiteiten;atoom_kern_en_deeltjes;Erft semantiek en eenheidsstructuren via SL_code.
+planck_constante;constante van Planck;h;energie*tijd;atoom_kern_en_deeltjes;Grootheidstype van de Planckconstante.
+aantal_deeltjes;aantal deeltjes;;aantal_entiteiten;atoom_kern_en_deeltjes;Erft semantiek en eenheidsstructuren via SL_code.
+deeltjesflux;deeltjesflux;phi;aantal_deeltjes*oppervlakte^-1*tijd^-1;atoom_kern_en_deeltjes;
+deeltjestroom;deeltjestroom;N_dot;aantal_deeltjes*tijd^-1;atoom_kern_en_deeltjes;
+aantal_alfa_deeltjes;aantal alfadeeltjes;;aantal_deeltjes;atoom_kern_en_deeltjes;Erft semantiek en eenheidsstructuren via SL_code.
+aantal_beta_deeltjes;aantal bètadeeltjes;;aantal_deeltjes;atoom_kern_en_deeltjes;Erft semantiek en eenheidsstructuren via SL_code.
+aantal_beta_instabiele_kernen;aantal bèta-instabiele kernen;N_beta;aantal_radioactieve_kernen;atoom_kern_en_deeltjes;Aantal kernen dat via bètaverval kan vervallen.
+aantal_beta_vervallen;aantal bètavervallen;;aantal_vervallen;atoom_kern_en_deeltjes;Erft semantiek en eenheidsstructuren via SL_code.
+aantal_radioactieve_kernen;aantal radioactieve kernen;N;aantal_entiteiten;atoom_kern_en_deeltjes;Aantal radioactieve kernen.
+aantal_vervallen;aantal vervallen;;aantal_entiteiten;atoom_kern_en_deeltjes;Erft semantiek en eenheidsstructuren via SL_code.
+beta_vervalsnelheid;bètavervalsnelheid;R_beta;aantal_beta_vervallen*tijd^-1=vervalsnelheid;atoom_kern_en_deeltjes;
+radioactiviteit;radioactiviteit;A;tijd^-1;atoom_kern_en_deeltjes;
+vervalconstante;vervalconstante;lambda_d;tijd^-1;atoom_kern_en_deeltjes;Waarschijnlijkheidstempo voor verval.
+vervalconstante_beta;bètavervalconstante;lambda_beta;vervalconstante;atoom_kern_en_deeltjes;Specialisatie van vervalconstante.
+vervalsnelheid;vervalsnelheid;R_d;aantal_vervallen*tijd^-1;atoom_kern_en_deeltjes;
+atoomnummer;atoomnummer;Z_a;aantal_entiteiten;atoom_kern_en_deeltjes;Aantal protonen in de kern van een atoom, bepalend voor het chemische element.
+massagetal;massagetal;A_m;aantal_entiteiten;atoom_kern_en_deeltjes;Totaal aantal nucleonen (protonen en neutronen) in een atoomkern.
+neutronengetal;neutronengetal;N_n;aantal_entiteiten;atoom_kern_en_deeltjes;Aantal neutronen in een atoomkern.
+atomaire_massa_eenheid;atomaire massa-eenheid;u_m;massa;atoom_kern_en_deeltjes;Massa-eenheid gedefinieerd als 1/12 van de massa van een vrij koolstof-12-atoom in rust.
+massadefect;massadefect;Delta_m;massa;atoom_kern_en_deeltjes;Verschil tussen de som van de massa's der losse nucleonen en de werkelijke kernmassa.
+spinkwantumgetal;spinkwantumgetal;s_q;aantal_entiteiten;atoom_kern_en_deeltjes;Kwantumgetal dat de intrinsieke draaiimpuls (spin) van een deeltje karakteriseert.
+hoofdkwantumgetal;hoofdkwantumgetal;n_q;aantal_entiteiten;atoom_kern_en_deeltjes;Kwantumgetal dat hoofdzakelijk het energieniveau en de schil van een elektron aangeeft.
+vervaltempo_specifiek;specifieke activiteit;a_s;radioactiviteit*massa^-1;atoom_kern_en_deeltjes;Radioactiviteit per eenheid van massa van een monster.
+molaire_geleidbaarheid;molaire geleidbaarheid;Lambda_m;elektrische_geleiding*stofconcentratie^-1;elektrochemie_en_transport;Geleidbaarheid van een elektrolytoplossing genormeerd op de molaire concentratie.
+stofoverdrachtscoefficient;stofoverdrachtscoëfficiënt;k_c;snelheid;elektrochemie_en_transport;Evenredigheidsfactor tussen molaire flux en concentratieverschil bij stofoverdracht.
+diffusiecoefficient;diffusiecoëfficiënt;D_diff;oppervlakte*tijd^-1;elektrochemie_en_transport;Evenredigheidsfactor tussen deeltjes- of molaire flux en de concentratiegradiënt (wet van Fick).
+elektrodepotentiaal;elektrodepotentiaal;E_el;elektrische_spanning;elektrochemie_en_transport;Elektrisch potentiaalverschil van een elektrode ten opzichte van een referentie-elektrode.
+stroomdichtheid_elektrochemisch;uitwisselingsstroomdichtheid;j_0;stroomdichtheid;elektrochemie_en_transport;Stroomdichtheid bij evenwicht waarbij anodische en kathodische deelstromen even groot zijn.
+overpotentiaal;overpotentiaal;eta_o;elektrische_spanning;elektrochemie_en_transport;Afwijking van de elektrodepotentiaal ten opzichte van de evenwichtspotentiaal.
+ionmobiliteit;ionmobiliteit;mu_i;snelheid*elektrische_veldsterkte^-1;elektrochemie_en_transport;Driftsnelheid van een ion per eenheid van aangelegd elektrisch veld.
+transportgetal;overdrachtsgetal;t_i;elektrische_stroom*elektrische_stroom^-1;elektrochemie_en_transport;Fractie van de totale elektrische stroom die door een bepaalde ionensoort wordt getransporteerd.
+elektrische_stroom;elektrische stroom;I;;elektromagnetisme;
+elektrische_capaciteit;elektrische capaciteit;C;elektrische_lading*elektrische_spanning^-1;elektromagnetisme;
+elektrische_geleiding;elektrische geleiding;G;elektrische_weerstand^-1;elektromagnetisme;
+elektrische_lading;elektrische lading;Q;elektrische_stroom*tijd;elektromagnetisme;
+elektrische_spanning;elektrische spanning;U;energie*elektrische_lading^-1;elektromagnetisme;
+elektrische_weerstand;elektrische weerstand;R;elektrische_spanning*elektrische_stroom^-1;elektromagnetisme;
+inductantie;inductantie;L;magnetische_flux*elektrische_stroom^-1;elektromagnetisme;
+magnetische_flux;magnetische flux;Phi;elektrische_spanning*tijd;elektromagnetisme;
+magnetische_fluxdichtheid;magnetische fluxdichtheid;B;magnetische_flux*oppervlakte^-1;elektromagnetisme;
+permeabiliteit_magnetisch;magnetische permeabiliteit;mu;inductantie*lengte^-1;elektromagnetisme;Magnetische permeabiliteit.
+permittiviteit;permittiviteit;epsilon;elektrische_capaciteit*lengte^-1;elektromagnetisme;Elektrische permittiviteit.
+elektrische_veldsterkte;elektrische veldsterkte;E_v;elektrische_spanning*lengte^-1;elektromagnetisme;Kracht per eenheid van positieve lading op een punt in een elektrisch veld.
+elektrische_verplaatsing;elektrische verplaatsing;D_e;elektrische_lading*oppervlakte^-1;elektromagnetisme;Dielectrische verplaatsingsdichtheid in een medium onder invloed van een elektrisch veld.
+magnetische_veldsterkte;magnetische veldsterkte;H_m;elektrische_stroom*lengte^-1;elektromagnetisme;Magnetiserend veld in een medium, gerelateerd aan fluxdichtheid en permeabiliteit.
+impedantie;elektrische impedantie;Z;elektrische_weerstand;elektromagnetisme;Complexe wisselstroomweerstand bestaande uit ohmse weerstand en reactantie.
+reactantie;reactantie;X;elektrische_weerstand;elektromagnetisme;Blindweerstand veroorzaakt door zelfinductie of capaciteit bij wisselstroom.
+inductieve_reactantie;inductieve reactantie;X_L;reactantie;elektromagnetisme;Blindweerstand van een spoel bij een gegeven hoekfrequentie.
+capacitieve_reactantie;capacitieve reactantie;X_C;reactantie;elektromagnetisme;Blindweerstand van een condensator bij een gegeven hoekfrequentie.
+stroomdichtheid;elektrische stroomdichtheid;J_e;elektrische_stroom*oppervlakte^-1;elektromagnetisme;Elektrische stroom loodrecht door een eenheid van oppervlakte.
+elementaire_lading;elementaire lading;e_l;elektrische_lading;elektromagnetisme;Grootte van de lading van één proton of de tegengestelde lading van één elektron.
+elektromotorische_spanning;elektromotorische spanning;U_bron;elektrische_spanning;elektromagnetisme;Bronspanning of geïnduceerde spanning in een gesloten kring.
+magnetisatie;magnetisatie;M_m;magnetische_veldsterkte;elektromagnetisme;Magnetisch dipoolmoment per eenheid van volume van een materiaal.
+elektrische_polarisatie;elektrische polarisatie;P_e;elektrische_verplaatsing;elektromagnetisme;Elektrisch dipoolmoment per eenheid van volume in een diëlektricum.
+admittantie;admittantie;Y;impedantie^-1;elektromagnetisme;"Omgekeerde van de elektrische impedantie; maat voor het geleiden van wisselstroom."
+kwaliteitsfactor;kwaliteitsfactor (Q-factor);Q_f;energie*energie^-1;elektromagnetisme;Dimensieloze maat voor de verhouding tussen opgeslagen energie en gedissipeerd vermogen per cyclus.
+rendement;rendement;eta;energie*energie^-1;energie_en_vermogen;
+arbeid;arbeid;W;kracht*lengte=energie;energie_en_vermogen;arbeid
+energie;energie;E;kracht*lengte;energie_en_vermogen;
+kinetische_energie;kinetische energie;E_k;{1/2}*massa*snelheid^2=energie;energie_en_vermogen;kinetische energie
+potentiele_energie;potentiële energie;E_p;massa*valversnelling*hoogteverschil=energie;energie_en_vermogen;potentiële energie
+vermogen;vermogen;P;energie*tijd^-1;energie_en_vermogen;
+actief_vermogen;actief vermogen;;vermogen;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+chemische_energie;chemische energie;;energie;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+elastische_energie;elastische energie;;energie;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+elektrische_energie;elektrische energie;;energie;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+mechanische_energie;mechanische energie;;energie;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+reactief_vermogen;reactief vermogen;;vermogen;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+schijnbaar_vermogen;schijnbaar vermogen;;vermogen;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+stralingsenergie;stralingsenergie;;energie;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+thermische_energie;thermische energie;;energie;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+warmtestroom;warmtestroom;;vermogen;energie_en_vermogen;Erft semantiek en eenheidsstructuren via SL_code.
+inwendige_energie;inwendige energie;U_i;energie;energie_en_vermogen;Totale microscopische kinetische en potentiële energie van de deeltjes in een systeem.
+enthalpie;enthalpie;H_e;energie;energie_en_vermogen;Thermodynamische toestandsgrootheid gelijk aan inwendige energie plus het product van druk en volume.
+gibbs_vrije_energie;vrije enthalpie (Gibbs);G_e;energie;energie_en_vermogen;Thermodynamische potentiaal die de maximale niet-expansie-arbeid bij constante T en p aangeeft.
+helmholtz_energie;vrije energie (Helmholtz);F_e;energie;energie_en_vermogen;Thermodynamische potentiaal gelijk aan inwendige energie min het product van temperatuur en entropie.
+bindingsenergie;bindingsenergie;E_b;energie;energie_en_vermogen;Energie nodig om een gebonden systeem of atoomkern volledig in afzonderlijke delen te splitsen.
+ionisatie_energie;ionisatie-energie;E_i;energie;energie_en_vermogen;Minimale energie om een elektron uit een atoom of ion in de grondtoestand te verwijderen.
+elektronvolt_energie;energie in elektronvolt;E_eV;energie;energie_en_vermogen;Energiegrootheid op atomaire en deeltjesschaal, gedefinieerd via de elementaire lading.
+thermisch_vermogen;thermisch vermogen;P_th;vermogen;energie_en_vermogen;Warmtehoeveelheid overgedragen of omgezet per tijdseenheid.
+elektrisch_vermogen;elektrisch vermogen;P_el;vermogen;energie_en_vermogen;Elektrische energie omgezet of overgedragen per tijdseenheid.
+specifieke_energie;soortelijke energie;e_m;energie*massa^-1;energie_en_vermogen;Energie per eenheid van massa.
+hoeveelheid_stof;hoeveelheid stof;n;;fysische_chemie;
+aantal_moleculen;aantal moleculen;;aantal_entiteiten;fysische_chemie;Erft semantiek en eenheidsstructuren via SL_code.
+getalconcentratie;getalconcentratie;C_N;aantal_entiteiten*volume^-1;fysische_chemie;
+molaire_massa;molaire massa;M;massa*hoeveelheid_stof^-1;fysische_chemie;
+molaliteit;molaliteit;b;hoeveelheid_stof*massa^-1;fysische_chemie;
+stofconcentratie;stofconcentratie;c;hoeveelheid_stof*volume^-1;fysische_chemie;
+avogadro_constante;constante van Avogadro;N_A;hoeveelheid_stof^-1;fysische_chemie;Grootheidstype van de Avogadroconstante.
+massafractie;massafractie;w;massa*massa^-1;fysische_chemie;
+molfractie;molfractie;x;hoeveelheid_stof*hoeveelheid_stof^-1;fysische_chemie;
+molariteit;molariteit;c_M;stofconcentratie;fysische_chemie;Stofconcentratie uitgedrukt in mol opgeloste stof per liter oplossing.
+massaconcentratie;massaconcentratie;rho_c;massa*volume^-1;fysische_chemie;Massa van een opgeloste stof gedeeld door het volume van het mengsel.
+evenwichtsconstante;evenwichtsconstante;K_eq;stofconcentratie*stofconcentratie^-1;fysische_chemie;Grootheid die de verhouding tussen producten en reactanten bij chemisch evenwicht karakteriseert.
+reactiesnelheid;reactiesnelheid;v_r;stofconcentratie*tijd^-1;fysische_chemie;Verandering van de stofconcentratie van een reactant of product per tijdseenheid.
+zuurconstante;zuurconstante;K_a;stofconcentratie;fysische_chemie;Evenwichtsconstante voor de dissociatie van een zuur in waterige oplossing.
+pH_waarde;zuurgraad (pH);pH;hoeveelheid_stof*hoeveelheid_stof^-1;fysische_chemie;Negatieve decimale logaritme van de waterstofionactiviteit of -concentratie.
+faraday_constante;constante van Faraday;F_c;elektrische_lading*hoeveelheid_stof^-1;fysische_chemie;Elektrische lading van één mol elementaire ladingen.
+molaire_enthalpie;molaire enthalpie;H_m;enthalpie*hoeveelheid_stof^-1;fysische_chemie;Enthalpie per eenheid van hoeveelheid stof.
+activeringsenergie;activeringsenergie;E_a;energie;fysische_chemie;Minimale energiebarrière die een systeem moet overwinnen voor een chemische reactie.
+dampfractie;dampfractie;x_d;hoeveelheid_stof*hoeveelheid_stof^-1;fysische_chemie;Fractie van een mengsel die zich in de gas- of dampfase bevindt.
+brekingshoek;brekingshoek;;vlakke_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+contacthoek;contacthoek;;vlakke_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+fasehoek;fasehoek;;vlakke_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+hellingshoek;hellingshoek;;vlakke_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+invalshoek;invalshoek;;vlakke_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+rotatiehoek;rotatiehoek;;vlakke_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+ruimtehoek;ruimtehoek;;vaste_hoek;hoeken;Erft semantiek en eenheidsstructuren via SL_code.
+vaste_hoek;vaste hoek;Omega;oppervlakte*straal^-2;hoeken;
+vlakke_hoek;vlakke hoek;alpha;booglengte*straal^-1;hoeken;
+hoekverplaatsing;hoekverplaatsing;theta;vlakke_hoek;hoeken;Verandering van de rotatiehoek van een star lichaam of puntmassa.
+richtingshoek;richtingshoek;phi;vlakke_hoek;hoeken;Hoek die een vector of lijn maakt ten opzichte van een referentie-as.
+afbuigingshoek;afbuigingshoek;delta;vlakke_hoek;hoeken;Hoek waarover een straal, deeltje of constructie wordt afgebogen.
+torsiehoek;wringingshoek;phi_t;vlakke_hoek;hoeken;Relatieve hoekverdraaiing tussen twee doorsneden van een getordeerde as.
+tophoek;tophoek;alpha_t;vlakke_hoek;hoeken;Hoek aan de top van een driehoek, kegel of prisma.
+polarhoek;poolhoek;theta;vlakke_hoek;hoeken;Hoekcoördinaat in pool- of bolcoördinaten ten opzichte van de poolas.
+azimuthoek;azimuthoek;phi;vlakke_hoek;hoeken;Horizontale hoek gemeten in het referentievlak vanaf een nulrichting.
+elevatiehoek;elevatiehoek;el;vlakke_hoek;hoeken;Verticale hoek omhoog vanaf het horizontale referentievlak.
+helling_lijn;richtingscoëfficiënt;m_rc;lengte*lengte^-1;hoeken;Helling van een rechte lijn gedefinieerd als verticale verandering gedeeld door horizontale verandering.
+excentriciteit;excentriciteit;e_exc;lengte*lengte^-1;hoeken;Maat voor de afwijking van een kegelsnede ten opzichte van een zuivere cirkel.
+kromming;kromming;kappa;kromtestraal^-1;hoeken;Maat voor hoe sterk een kromme afwijkt van een rechte lijn op een bepaald punt.
+argument_complex_getal;argument van een complex getal;arg_z;vlakke_hoek;hoeken;Georiënteerde hoek van de voerstraal van een complex getal ten opzichte van de positieve reële as.
+voortplantingssnelheid;voortplantingssnelheid;c_m;snelheid;kinematica;Specialisatie van snelheid.
+centripetale_versnelling;centripetale versnelling;a_c;versnelling;kinematica;Specialisatie van versnelling.
+ruk;ruk;j;versnelling*tijd^-1;kinematica;
+snelheid;snelheid;v;lengte*tijd^-1;kinematica;
+tempo;tempo;tau;tijd*lengte^-1;kinematica;
+verplaatsing;verplaatsing;u;lengte;kinematica;Specialisatie van lengte.
+versnelling;versnelling;a;snelheid*tijd^-1;kinematica;
+fasesnelheid;fasesnelheid;;snelheid;kinematica;Erft semantiek en eenheidsstructuren via SL_code.
+gemiddelde_snelheid;gemiddelde snelheid;;snelheid;kinematica;Erft semantiek en eenheidsstructuren via SL_code.
+groepssnelheid;groepssnelheid;;snelheid;kinematica;Erft semantiek en eenheidsstructuren via SL_code.
+stroomsnelheid;stroomsnelheid;;snelheid;kinematica;Erft semantiek en eenheidsstructuren via SL_code.
+hoeksnelheid;hoeksnelheid;omega;vlakke_hoek*tijd^-1;kinematica;Verandering van de hoekpositie per tijdseenheid.
+hoekversnelling;hoekversnelling;alpha;hoeksnelheid*tijd^-1;kinematica;Verandering van de hoeksnelheid per tijdseenheid.
+tangentiale_snelheid;tangentiële snelheid;v_t;snelheid;kinematica;Snelheidscomponent raaklijnig aan een cirkel- of kromlijnige baan.
+radiale_snelheid;radiale snelheid;v_r;snelheid;kinematica;Snelheidscomponent langs de verbindingslijn naar het middelpunt of de oorsprong.
+normale_versnelling;normale versnelling;a_n;versnelling;kinematica;Versnellingscomponent loodrecht op de baan gericht naar het kromtemiddelpunt.
+tangentiale_versnelling;tangentiële versnelling;a_t;versnelling;kinematica;Versnellingscomponent raaklijnig aan de baan die de baansnelheid verandert.
+eindsnelheid;eindsnelheid;v_e;snelheid;kinematica;Snelheid aan het einde van een beschouwd tijdsinterval of traject.
+beginsnelheid;beginsnelheid;v_0;snelheid;kinematica;Snelheid op het beginpunt of bij t = 0 van een beweging.
+ontsnappingssnelheid;ontsnappingssnelheid;v_on;snelheid;kinematica;Minimale snelheid om zonder verdere voortstuwing aan een gravitatieveld te ontsnappen.
+lichtsnelheid_vacuum;lichtsnelheid in vacuüm;c;snelheid;kinematica;Fundamentele voortplantingssnelheid van elektromagnetische straling in vacuüm.
+geluidssnelheid;geluidssnelheid;c_g;snelheid;kinematica;Voortplantingssnelheid van een mechanische geluidsgolf door een medium.
+driftsnelheid;driftsnelheid;v_d;snelheid;kinematica;Gemiddelde snelheid waarmee ladingsdragers zich onder invloed van een veld verplaatsen.
+afgeleide_waarde;afgeleide functie-waarde;f_acc;lengte*lengte^-1;kinematica;Lokale veranderingssnelheid van een functie ten opzichte van zijn onafhankelijke variabele.
+differentiaalquotient;differentiaalquotiënt;dy_dx;lengte*lengte^-1;kinematica;Limietwaarde van het differentiequotiënt wanneer het interval naar nul nadert.
+lengte;lengte;l;;lengte;
+afstand;afstand;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+booglengte;booglengte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+breedte;breedte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+diameter;diameter;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+diepte;diepte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+dikte;dikte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+golflengte;golflengte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+hoogte;hoogte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+hoogteverschil;hoogteverschil;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+straal;straal;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+waterdiepte;waterdiepte;;lengte;lengte;Erft semantiek en eenheidsstructuren via SL_code.
+x_coordinaat;x-coördinaat;x;lengte;lengte;Cartesische positiecoördinaat langs de horizontale as.
+y_coordinaat;y-coördinaat;y;lengte;lengte;Cartesische positiecoördinaat langs de verticale as.
+z_coordinaat;z-coördinaat;z;lengte;lengte;Cartesische positiecoördinaat langs de derde ruimtelijke as.
+omtrek;omtrek;O;lengte;lengte;Totale lengte van de rand van een vlakke figuur.
+kromtestraal;kromtestraal;R_c;lengte;lengte;Straal van de osculerende cirkel van een kromme op een bepaald punt.
+brandpuntsafstand;brandpuntsafstand;f;lengte;lengte;Afstand tussen het optisch centrum van een lens of spiegel en het brandpunt.
+voorwerpsafstand;voorwerpsafstand;v;lengte;lengte;Afstand van een voorwerp tot een lens of spiegel.
+beeldafstand;beeldafstand;b;lengte;lengte;Afstand van het gevormde beeld tot een lens of spiegel.
+uitwijking;uitwijking;u;lengte;lengte;Momentane afstand van een trillend deeltje tot de evenwichtsstand.
+amplitude;amplitude;A;lengte;lengte;Maximale uitwijking van een trilling of golf ten opzichte van de evenwichtsstand.
+vrije_weglengte;gemiddelde vrije weglengte;lambda_m;lengte;lengte;Gemiddelde afstand die een deeltje aflegt tussen twee opeenvolgende botsingen.
+de_broglie_golflengte;de Broglie-golflengte;lambda_dB;lengte;lengte;Golflengte geassocieerd met een materiedeeltje volgens de kwantummechanica.
+compton_golflengte;Compton-golflengte;lambda_C;lengte;lengte;Karakteristieke golflengteverschuiving bij Comptonverstrooiing.
+schwartzschildstraal;Schwarzschildstraal;r_s;lengte;lengte;Kritieke straal waarbij de ontsnappingssnelheid gelijk is aan de lichtsnelheid.
+vectorlengte;norm van een vector;v_norm;lengte;lengte;Euclidische lengte of grootte van een vector in de ruimte.
+modulus_complex_getal;modulus van een complex getal;z_mod;lengte;lengte;Afstand van een complex getal tot de oorsprong in het complexe vlak.
+gradient_grootte;grootte van de gradiënt;grad_f;lengte^-1;lengte;Grootte van de vector van partiële afgeleiden die de richting van de sterkste stijging aangeeft.
+compressibiliteit;compressibiliteit;beta;druk^-1;materiaaleigenschappen;
+soortelijke_weerstand;soortelijke elektrische weerstand;rho_e;elektrische_weerstand*lengte;materiaaleigenschappen;Intrinsieke materiaaleigenschap die bepaalt hoe sterk een materiaal elektrische stroom belemmert.
+elektrische_geleidbaarheid;elektrische geleidbaarheid;sigma_e;soortelijke_weerstand^-1;materiaaleigenschappen;"Omgekeerde van de soortelijke elektrische weerstand; maat voor elektrische geleiding van het materiaal."
+thermische_uitzettingscoefficient;lineaire thermische uitzettingscoëfficiënt;alpha_L;rek*thermodynamische_temperatuur^-1;materiaaleigenschappen;Relatieve lengteverandering van een materiaal per graad temperatuurverandering.
+volumetrische_uitzettingscoefficient;volumetrische uitzettingscoëfficiënt;beta_V;volumerek*thermodynamische_temperatuur^-1;materiaaleigenschappen;Relatieve volumeverandering van een materiaal per graad temperatuurverandering.
+vochtgehalte;vochtgehalte;w_v;massa*massa^-1;materiaaleigenschappen;Verhouding tussen de massa van aanwezig water en de droge of totale massa van een materiaal.
+porositeit;porositeit;phi_p;porievolume*volume^-1;materiaaleigenschappen;Verhouding tussen het porievolume en het totale bulkvolume van een poreus materiaal.
+hardheid_vickers;hardheidswaarde;HV;kracht*oppervlakte^-1;materiaaleigenschappen;Maat voor de weerstand van een materiaal tegen lokale plastische indrukking.
+taaiheid;breuktaaiheid;K_Ic;mechanische_spanning*lengte^1/2;materiaaleigenschappen;Maat voor het vermogen van een materiaal met een scheur om brosse breuk te weerstaan.
+temperatuurcoefficient_weerstand;temperatuurcoëfficiënt van weerstand;alpha_R;elektrische_weerstand*elektrische_weerstand^-1*thermodynamische_temperatuur^-1;materiaaleigenschappen;Relatieve verandering van elektrische weerstand per eenheid van temperatuurverandering.
+dielektrische_constante;relatieve permittiviteit;epsilon_r;permittiviteit*permittiviteit^-1;materiaaleigenschappen;Verhouding tussen de permittiviteit van een medium en de elektrische permittiviteit van vacuüm.
+massa;massa;m;;mechanica;
+gravitatieconstante;gravitatieconstante;G;lengte^3*massa^-1*tijd^-2;mechanica;Grootheidstype van de gravitatieconstante.
+boter_massa;botermassa;;massa;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+druk;druk;p;kracht*oppervlakte^-1;mechanica;
+gewichtskracht;gewichtskracht;F_g;kracht;mechanica;Specialisatie van kracht.
+impuls;impuls;J;kracht*tijd;mechanica;
+kracht;kracht;F;massa*versnelling;mechanica;
+krachtmoment;krachtmoment;M;kracht*lengte;mechanica;
+momentum;momentum;p;massa*snelheid;mechanica;
+valversnelling;valversnelling;;versnelling;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+absolute_druk;absolute druk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+constructiemassa;constructiemassa;;massa;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+contactdruk;contactdruk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+dynamische_druk;dynamische druk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+hydrostatische_druk;hydrostatische druk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+monster_massa;monster massa;;massa;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+normaalkracht;normaalkracht;;kracht;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+onderdruk;onderdruk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+opwaartse_kracht;opwaartse kracht;;kracht;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+overdruk;overdruk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+partiele_druk;partiele druk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+schuifkracht;schuifkracht;;kracht;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+stofmassa;stofmassa;;massa;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+waterdruk;waterdruk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+weerstandskracht;weerstandskracht;;kracht;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+winddruk;winddruk;;druk;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+wrijvingskracht;wrijvingskracht;;kracht;mechanica;Erft semantiek en eenheidsstructuren via SL_code.
+lineaire_massa;lineaire massa;rho_L;massa*lengte^-1;mechanica;
+massatraagheidsmoment;massatraagheidsmoment;I_m;massa*lengte^2;mechanica;
+oppervlaktemassa;oppervlaktemassa;rho_A;massa*oppervlakte^-1;mechanica;
+zwaartekracht;zwaartekracht;F_z;kracht;mechanica;Gravitatiekracht die een hemellichaam op een massa uitoefent.
+spankracht;spankracht;F_s;kracht;mechanica;Trekkracht die door een gespannen touw, kabel of draad wordt overgebracht.
+veerkracht;veerkracht;F_v;kracht;mechanica;Terugdrijvende kracht uitgeoefend door een vervormde elastische veer.
+middelpuntzoekende_kracht;middelpuntzoekende kracht;F_mpz;kracht;mechanica;Resulterende kracht gericht naar het kromtemiddelpunt bij een kromlijnige beweging.
+lorentzkracht;Lorentzkracht;F_L;kracht;mechanica;Kracht op een bewegende elektrische lading in een elektrisch en magnetisch veld.
+coulombkracht;Coulombkracht;F_C;kracht;mechanica;Elektrostatische kracht tussen twee elektrische ladingen.
+resulterende_kracht;resulterende kracht;F_res;kracht;mechanica;Vectorsom van alle krachten die op een lichaam werken.
+impulsmoment;impulsmoment;L;krachtmoment*tijd;mechanica;Rotationele tegenhanger van lineaire impuls ten opzichte van een punt of as.
+koppel;koppel;T_k;krachtmoment;mechanica;Draaiend moment dat op een lichaam wordt uitgeoefend, vaak bij assen en motoren.
+atmosferische_druk;atmosferische druk;p_atm;druk;mechanica;Druk uitgeoefend door de bovenliggende luchtkolom van de atmosfeer.
+dampdruk;verzadigde dampdruk;p_v;druk;mechanica;Druk van een damp in thermodynamisch evenwicht met zijn gecondenseerde fase.
+osmotische_druk;osmotische druk;Pi;druk;mechanica;Drukverschil dat osmose over een semipermeabel membraan net voorkomt.
+specifiek_gewicht;soortelijk gewicht;gamma_w;kracht*volume^-1;mechanica;Gewicht per eenheid van volume van een stof of materiaal.
+wrijvingscoefficient;wrijvingscoëfficiënt;mu_w;kracht*normaalkracht^-1;mechanica;Verhouding tussen wrijvingskracht en normaalkracht tussen twee contactvlakken.
+restitutiecoefficient;restitutiecoëfficiënt;e;snelheid*snelheid^-1;mechanica;Maat voor de elasticiteit van een botsing tussen twee lichamen.
+traagheidsmoment_lijn;traagheidsmoment t.o.v. as;I_a;massatraagheidsmoment;mechanica;Maat voor de weerstand van een lichaam tegen hoekversnelling om een specifieke as.
+oppervlakte;oppervlakte;A;lengte^2;oppervlakte;
+doorsnede_oppervlakte;doorsnede oppervlakte;;oppervlakte;oppervlakte;Erft semantiek en eenheidsstructuren via SL_code.
+nat_oppervlak;nat oppervlak;;oppervlakte;oppervlakte;Erft semantiek en eenheidsstructuren via SL_code.
+projectie_oppervlakte;projectie oppervlakte;;oppervlakte;oppervlakte;Erft semantiek en eenheidsstructuren via SL_code.
+warmtewisseloppervlakte;warmtewisseloppervlakte;;oppervlakte;oppervlakte;Erft semantiek en eenheidsstructuren via SL_code.
+zijoppervlakte;zijoppervlakte;A_z;oppervlakte;oppervlakte;Oppervlakte van de zijwanden van een lichaam exclusief grond- en bovenvlak.
+totaal_oppervlak;totaal oppervlak;A_tot;oppervlakte;oppervlakte;Totale buitenoppervlakte van een driedimensionaal lichaam.
+grondvlak_oppervlakte;grondvlakoppervlakte;G;oppervlakte;oppervlakte;Oppervlakte van het basisvlak van een meetkundig lichaam.
+werkzame_doorsnede;werkzame doorsnede;sigma_cs;oppervlakte;oppervlakte;Effectieve oppervlakte die de kans op een kernreactie of verstrooiing beschrijft.
+specifiek_oppervlak;specifiek oppervlak;S_A;oppervlakte;oppervlakte;Oppervlakte per eenheid van massa of volume van een materiaal.
+boloppervlakte;boloppervlakte;A_bol;oppervlakte;oppervlakte;Oppervlakte van een bol met straal r.
+cirkeloppervlakte;cirkeloppervlakte;A_cirkel;oppervlakte;oppervlakte;Oppervlakte ingesloten door een cirkel met straal r.
+drager_oppervlakte;draagoppervlakte;A_dr;oppervlakte;oppervlakte;Oppervlakte dat mechanische belasting opneemt of overdraagt.
+oppervlakte_onder_kromme;bepaalde integraal (oppervlakte);I_int;oppervlakte;oppervlakte;Getekende oppervlakte ingesloten tussen de grafiek van een functie en de horizontale as.
+inproduct;inproduct (scalair product);s_inp;lengte*lengte;oppervlakte;Scalair product van twee vectoren, gerelateerd aan hun lengten en de hoek ertussen.
+uitproduct_grootte;grootte van het uitproduct;u_uit;oppervlakte;oppervlakte;"Grootte van het vectorproduct van twee vectoren; gelijk aan het oppervlak van hun parallellogram."
+determinant_waarde;determinant;det_A;oppervlakte;oppervlakte;"Scalaire waarde verbonden aan een vierkante matrix; bij 2x2 gelijk aan het georiënteerde oppervlak."
+lichtsterkte;lichtsterkte;Iv;;optica_en_straling;
+wien_constante;verplaatsingsconstante van Wien;b;lengte*thermodynamische_temperatuur;optica_en_straling;Grootheidstype van de verplaatsingsconstante van Wien.
+lichtstroom;lichtstroom;Phi_v;lichtsterkte*vaste_hoek;optica_en_straling;
+verlichtingssterkte;verlichtingssterkte;E_v;lichtstroom*oppervlakte^-1;optica_en_straling;
+aantal_fotonen;aantal fotonen;;aantal_deeltjes;optica_en_straling;Erft semantiek en eenheidsstructuren via SL_code.
+fotonenflux;fotonenflux;phi_gamma;aantal_fotonen*oppervlakte^-1*tijd^-1=deeltjesflux;optica_en_straling;
+geabsorbeerde_dosis;geabsorbeerde dosis;D;energie*massa^-1;optica_en_straling;
+irradiantie;irradiantie;E_e;stralingsvermogen*oppervlakte^-1;optica_en_straling;
+stralingsvermogen;stralingsvermogen;Phi_e;energie*tijd^-1;optica_en_straling;
+brekingsindex;brekingsindex;n_b;snelheid*snelheid^-1;optica_en_straling;Verhouding tussen de lichtsnelheid in vacuüm en de fasesnelheid in een medium.
+lenssterkte;sterkte van een lens;S_l;brandpuntsafstand^-1;optica_en_straling;Omgekeerde van de brandpuntsafstand, uitgedrukt in dioptrieën.
+vergrotingsfactor;lineaire vergroting;V_g;lengte*lengte^-1;optica_en_straling;Verhouding tussen beeldgrootte en voorwerpsgrootte bij optische afbeelding.
+stralingsintensiteit;stralingsintensiteit;I_e;stralingsvermogen*ruimtehoek^-1;optica_en_straling;Stralingsvermogen uitgezonden per eenheid van ruimtehoek in een bepaalde richting.
+bestralingssterkte_fotonen;fotonenbestralingssterkte;E_p;fotonenflux;optica_en_straling;Aantal invallende fotonen per oppervlakte-eenheid en tijdseenheid.
+equivalente_dosis;equivalente dosis;H_d;geabsorbeerde_dosis;optica_en_straling;Geabsorbeerde dosis gewogen met een stralingsweegfactor voor biologisch effect.
+effectieve_dosis;effectieve dosis;E_d;equivalente_dosis;optica_en_straling;Som van gewogen equivalente doses over weefsels en organen.
+absorptiecoefficient;lineaire absorptiecoëfficiënt;mu_a;lengte^-1;optica_en_straling;Fractie van de straling die per eenheid van weglengte in een medium wordt geabsorbeerd.
+fotonenergie;fotonenergie;E_f;energie;optica_en_straling;Energie van één foton, evenredig met de frequentie van de elektromagnetische straling.
+specifieke_lichtuitstraling;specifieke lichtuitstraling;M_v;lichtstroom*oppervlakte^-1;optica_en_straling;Lichtstroom uitgezonden door een oppervlakte-eenheid.
+frequentie;frequentie;f;tijd^-1;periodieke_verschijnselen;
+periode;periode;T;frequentie^-1;periodieke_verschijnselen;
+botsingsfrequentie;botsingsfrequentie;;frequentie;periodieke_verschijnselen;Erft semantiek en eenheidsstructuren via SL_code.
+pulsfrequentie;pulsfrequentie;;frequentie;periodieke_verschijnselen;Erft semantiek en eenheidsstructuren via SL_code.
+hoekfrequentie;hoekfrequentie;omega;vlakke_hoek*tijd^-1;periodieke_verschijnselen;"Aantal radialen per tijdseenheid; gelijk aan 2*pi*frequentie."
+bandbreedte;bandbreedte;Delta_f;frequentie;periodieke_verschijnselen;Verschil tussen bovenste en onderste grensfrequentie van een signaal of systeem.
+eigenfrequentie;eigenfrequentie;f_0;frequentie;periodieke_verschijnselen;Natuurlijke trillingsfrequentie van een ongedempt systeem bij vrije trilling.
+resonantiehoekfrequentie;resonantiehoekfrequentie;omega_r;vlakke_hoek*tijd^-1;periodieke_verschijnselen;Hoekfrequentie waarbij een gedempt aangedreven systeem maximale respons vertoont.
+golftal;golftal;k;vlakke_hoek*lengte^-1;periodieke_verschijnselen;"Aantal radialen per eenheid van lengte; gelijk aan 2*pi/golflengte."
+spectrale_bandbreedte;spectrale breedte;Delta_nu;frequentie;periodieke_verschijnselen;Breedte van een spectraallijn of frequentieverdeling.
+beatfrequentie;zwevingsfrequentie;f_z;frequentie;periodieke_verschijnselen;Verschilfrequentie bij superpositie van twee golven met licht verschillende frequenties.
+poissongetal;poissongetal;nu;rek*rek^-1;sterkteleer_en_constructie;
+rek;rek;epsilon;lengte*lengte^-1;sterkteleer_en_constructie;
+oppervlaktetraagheidsstraal;oppervlaktetraagheidsstraal;i;kwadratisch_oppervlaktemoment^1/2*oppervlakte^-1/2;sterkteleer_en_constructie;Geometrische traagheidsstraal.
+elasticiteitsmodulus;elasticiteitsmodulus;E;mechanische_spanning*rek^-1;sterkteleer_en_constructie;Spanning per rek.
+buigmoment;buigmoment;;krachtmoment;sterkteleer_en_constructie;Erft semantiek en eenheidsstructuren via SL_code.
+drukspanning;drukspanning;;mechanische_spanning;sterkteleer_en_constructie;Erft semantiek en eenheidsstructuren via SL_code.
+normaalspanning;normaalspanning;;mechanische_spanning;sterkteleer_en_constructie;Erft semantiek en eenheidsstructuren via SL_code.
+schuifspanning;schuifspanning;;mechanische_spanning;sterkteleer_en_constructie;Erft semantiek en eenheidsstructuren via SL_code.
+torsiemoment;torsiemoment;;krachtmoment;sterkteleer_en_constructie;Erft semantiek en eenheidsstructuren via SL_code.
+trekspanning;trekspanning;;mechanische_spanning;sterkteleer_en_constructie;Erft semantiek en eenheidsstructuren via SL_code.
+mechanische_spanning;mechanische spanning;sigma;kracht*oppervlakte^-1;sterkteleer_en_constructie;
+eerste_oppervlaktemoment;eerste oppervlaktemoment;Q;oppervlakte*lengte;sterkteleer_en_constructie;
+elastisch_weerstandsmoment;elastisch weerstandsmoment;W_el;kwadratisch_oppervlaktemoment*lengte^-1;sterkteleer_en_constructie;
+kwadratisch_oppervlaktemoment;kwadratisch oppervlaktemoment;I;oppervlakte*lengte^2;sterkteleer_en_constructie;
+plastisch_weerstandsmoment;plastisch weerstandsmoment;W_pl;oppervlakte*lengte;sterkteleer_en_constructie;
+polair_oppervlaktemoment;polair oppervlaktemoment;J_p;oppervlakte*lengte^2;sterkteleer_en_constructie;
+torsieconstante;torsieconstante;I_t;lengte^4;sterkteleer_en_constructie;
+veerconstante;veerconstante;k;kracht*lengte^-1;sterkteleer_en_constructie;
+welvingsconstante;welvingsconstante;I_w;lengte^6;sterkteleer_en_constructie;
+schuifmodulus;glijdingsmodulus;G_s;mechanische_spanning*rek^-1;sterkteleer_en_constructie;Verhouding tussen schuifspanning en afschuiving (schuifrek) in het elastisch gebied.
+bulkmodulus;compressiemodulus;K_b;druk*volumefractie^-1;sterkteleer_en_constructie;Maat voor de weerstand van een materiaal tegen uniforme volumeverandering onder druk.
+vloeigrens;vloeigrens;sigma_v;mechanische_spanning;sterkteleer_en_constructie;Spanning waarbij een materiaal begint plastisch te vervormen.
+treksterkte;treksterkte;R_m;mechanische_spanning;sterkteleer_en_constructie;Maximale trekspanning die een materiaal kan weerstaan voor bezwijken.
+doorbuiging;doorbuiging;w_b;lengte;sterkteleer_en_constructie;Loodrechte verplaatsing van een punt op een balk of plaat onder belasting.
+dwarskracht;dwarskracht;V_d;kracht;sterkteleer_en_constructie;Inwendige kracht loodrecht op de lengte-as van een constructie-element.
+normaalkracht_inwendig;normaalkracht inwendig;N_k;kracht;sterkteleer_en_constructie;Inwendige kracht langs de as van een staaf of balk.
+schuifrek;schuifrek;gamma_s;vlakke_hoek;sterkteleer_en_constructie;Hoekverandering die optreedt bij zuivere afschuiving.
+volumerek;volumerek;epsilon_v;volume*volume^-1;sterkteleer_en_constructie;Relatieve volumeverandering van een vervormbaar lichaam.
+veiligheidsfactor;veiligheidsfactor;SF;mechanische_spanning*mechanische_spanning^-1;sterkteleer_en_constructie;Verhouding tussen toelaatbare/bezwijkbelasting en optredende belasting.
+froudegetal;getal van Froude;Fr;snelheid*valversnelling^-1/2*lengte^-1/2;stromingsleer;
+reynoldsgetal;getal van Reynolds;Re;massadichtheid*snelheid*lengte*dynamische_viscositeit^-1;stromingsleer;
+afvoer;afvoer;;volumestroom;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+brandstofdebiet;brandstofdebiet;;volumestroom;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+bulk_dichtheid;bulk dichtheid;;massadichtheid;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+debiet;debiet;;volumestroom;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+gasdichtheid;gasdichtheid;;massadichtheid;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+luchtdebiet;luchtdebiet;;volumestroom;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+massadebiet;massadebiet;;massastroom;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+vloeistofdichtheid;vloeistofdichtheid;;massadichtheid;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+waterdebiet;waterdebiet;;volumestroom;stromingsleer;Erft semantiek en eenheidsstructuren via SL_code.
+dynamische_viscositeit;dynamische viscositeit;eta;druk*tijd;stromingsleer;
+kinematische_viscositeit;kinematische viscositeit;nu;dynamische_viscositeit*massadichtheid^-1;stromingsleer;
+massadichtheid;massadichtheid;rho;massa*volume^-1;stromingsleer;
+massastroom;massastroom;m_dot;massa*tijd^-1;stromingsleer;
+volumestroom;volumestroom;Q;volume*tijd^-1;stromingsleer;
+oppervlaktespanning;oppervlaktespanning;gamma;kracht*lengte^-1;stromingsleer;
+permeabiliteit;permeabiliteit;k;lengte^2;stromingsleer;
+relatieve_dichtheid;relatieve dichtheid;d_rel;massadichtheid*massadichtheid^-1;stromingsleer;Verhouding tussen de dichtheid van een stof en die van een referentiestof (meestal water).
+reynoldsgetal_kritisch;kritisch Reynoldsgetal;Re_kr;reynoldsgetal;stromingsleer;Grenswaarde van het Reynoldsgetal waarbij een stroming overgaat van laminair naar turbulent.
+machgetal;getal van Mach;Ma;snelheid*snelheid^-1;stromingsleer;Verhouding tussen de lokale stroomsnelheid en de lokale geluidssnelheid.
+webergetal;getal van Weber;We;kracht*kracht^-1;stromingsleer;Verhouding tussen traagheidskrachten en oppervlaktespanningskrachten in een stroming.
+hydraulische_kop;hydraulische kop;H;lengte;stromingsleer;Totale mechanische energie per gewichtseenheid van een stromende vloeistof, uitgedrukt als hoogte.
+stromingsweerstandscoefficient;weerstandscoëfficiënt;C_w;kracht*kracht^-1;stromingsleer;Dimensieloze maat voor de aerodynamische of hydrodynamische weerstand van een object.
+specifieke_massastroom;massastroomdichtheid;j_m;massastroom*oppervlakte^-1;stromingsleer;Massastroom per eenheid van doorsnede-oppervlakte.
+specifieke_volumestroom;volumestroomdichtheid;j_v;volumestroom*oppervlakte^-1;stromingsleer;Volumestroom per eenheid van doorsnede-oppervlakte (Darcy-snelheid).
+divergentie_waarde;divergentie;div_F;lengte^-1;stromingsleer;Scalaire grootheid die de mate aangeeft waarin een vectorveld uit een punt stroomt of erin convergeert.
+thermodynamische_temperatuur;thermodynamische temperatuur;T;;thermodynamica;
+boltzmann_constante;constante van Boltzmann;k_B;energie*thermodynamische_temperatuur^-1;thermodynamica;Grootheidstype van de Boltzmannconstante.
+gasconstante;molaire gasconstante;R;energie*hoeveelheid_stof^-1*thermodynamische_temperatuur^-1;thermodynamica;Grootheidstype van de molaire gasconstante.
+stefan_boltzmann_constante;constante van Stefan-Boltzmann;sigma;vermogen*oppervlakte^-1*thermodynamische_temperatuur^-4;thermodynamica;Grootheidstype van de Stefan-Boltzmannconstante.
+entropie;entropie;S;energie*thermodynamische_temperatuur^-1;thermodynamica;
+specifieke_warmtecapaciteit;soortelijke warmtecapaciteit;c;energie*massa^-1*thermodynamische_temperatuur^-1;thermodynamica;
+warmtecapaciteit;warmtecapaciteit;C;energie*thermodynamische_temperatuur^-1;thermodynamica;
+warmteflux;warmteflux;q;vermogen*oppervlakte^-1;thermodynamica;
+warmtegeleidingscoefficient;warmtegeleidingscoëfficiënt;lambda;vermogen*lengte^-1*thermodynamische_temperatuur^-1;thermodynamica;Warmtegeleidingsvermogen per lengte en temperatuurverschil.
+celsius_temperatuur;temperatuur in graden Celsius;t_C;thermodynamische_temperatuur;thermodynamica;Temperatuurschaal met verschoven nulpunt ten opzichte van de Kelvin-schaal.
+temperatuurverschil;temperatuurverschil;Delta_T;thermodynamische_temperatuur;thermodynamica;"Verschil tussen twee temperaturen; gelijk in Kelvin en graden Celsius."
+soortelijke_smeltwarmte;soortelijke smeltwarmte;L_f;energie*massa^-1;thermodynamica;Warmte nodig om één kilogram van een stof bij de smelttemperatuur volledig te smelten.
+soortelijke_verdampingswarmte;soortelijke verdampingswarmte;L_v;energie*massa^-1;thermodynamica;Warmte nodig om één kilogram vloeistof bij het kookpunt volledig te verdampen.
+warmteoverdrachtscoefficient;warmteoverdrachtscoëfficiënt;h_w;vermogen*oppervlakte^-1*thermodynamische_temperatuur^-1;thermodynamica;Warmtestroom per oppervlakte-eenheid en temperatuurverschil tussen wand en fluïdum.
+molaire_warmtecapaciteit;molaire warmtecapaciteit;C_m;energie*hoeveelheid_stof^-1*thermodynamische_temperatuur^-1;thermodynamica;Warmtecapaciteit per mol van een stof.
+molaire_entropie;molaire entropie;S_m;entropie*hoeveelheid_stof^-1;thermodynamica;Entropie per eenheid van hoeveelheid stof.
+carnot_rendement;Carnot-rendement;eta_C;rendement;thermodynamica;Maximaal theoretisch rendement van een warmtemachine werkend tussen twee warmtereservoirs.
+stralingstemperatuur;stralingstemperatuur;T_s;thermodynamische_temperatuur;thermodynamica;Temperatuur van een zwarte straler met dezelfde uitgestraalde fluxdichtheid.
+dauwpuntstemperatuur;dauwpuntstemperatuur;T_d;thermodynamische_temperatuur;thermodynamica;Temperatuur waarbij een gasmengsel bij constante druk verzadigd raakt met damp.
+tijd;tijd;t;;tijd;
+periode_duur;periode duur;;tijd;tijd;Erft semantiek en eenheidsstructuren via SL_code.
+reactietijd;reactietijd;;tijd;tijd;Erft semantiek en eenheidsstructuren via SL_code.
+tijdsinterval;tijdsinterval;;tijd;tijd;Erft semantiek en eenheidsstructuren via SL_code.
+verblijftijd;verblijftijd;;tijd;tijd;Erft semantiek en eenheidsstructuren via SL_code.
+halveringstijd;halveringstijd;t_1/2;tijd;tijd;Tijd waarin de hoeveelheid van een stof of activiteit van een nuclide tot de helft afneemt.
+gemiddelde_levensduur;gemiddelde levensduur;tau;tijd;tijd;Gemiddelde tijd dat een systeem of onstabiel deeltje in een toestand blijft.
+looptijd;looptijd;t_l;tijd;tijd;Tijd die een signaal, golf of object nodig heeft om een traject af te leggen.
+valtijd;valtijd;t_val;tijd;tijd;Tijdsduur vanaf het loslaten van een vallend lichaam tot het bereiken van een referentiepunt.
+schakeltijd;schakeltijd;t_s;tijd;tijd;Tijdsduur benodigd voor een overgang tussen twee toestanden of schakelstanden.
+relaxatietijd;relaxatietijd;tau_r;tijd;tijd;Karakteristieke tijdsconstante waarmee een systeem terugkeert naar evenwicht.
+volumefractie;volumefractie;phi;volume*volume^-1;volume;
+volume;volume;V;lengte^3;volume;
+gasvolume;gasvolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+haver_volume;havervolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+koren_volume;korenvolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+melk_volume;melkvolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+vloeistofvolume;vloeistofvolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+opslagvolume;opslagvolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+porievolume;porievolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+verplaatsingsvolume;verplaatsingsvolume;;volume;volume;Erft semantiek en eenheidsstructuren via SL_code.
+molair_volume;molair volume;V_m;volume;volume;Volume ingenomen door één mol van een stof bij gegeven temperatuur en druk.
+specifiek_volume;specifiek volume;v_s;volume;volume;"Volume per eenheid van massa; het omgekeerde van de massadichtheid."
+inhoud_cilinder;cilindervolume;V_cil;volume;volume;Volume van een cilinder als product van grondvlakoppervlakte en hoogte.
+inhoud_bol;bolvolume;V_bol;volume;volume;Volume ingesloten door een bol met straal r.
+inhoud_piramide;piramide- of kegelvolume;V_pir;volume;volume;Volume van een piramide of kegel gelijk aan een derde maal grondvlak maal hoogte.
+slagvolume;slagvolume;V_s;volume;volume;Volume verplaatst tussen bovenste en onderste dode punt in een cilinder.
+dood_volume;schadelijk volume;V_d;volume;volume;Restvolume dat achterblijft aan het einde van een compressieslag.
+vloeistofpeil_volume;vloeistofinhoud;V_vl;volume;volume;Actueel volume van een vloeistof in een reservoir of leiding.
+omwentelingsvolume;omwentelingsvolume;V_omw;volume;volume;Volume ontstaan door het wentelen van een vlakke figuur om een as.
+katalytische_activiteit;katalytische activiteit;z;hoeveelheid_stof*tijd^-1;fysische_chemie;Hoeveelheid stof die per tijdseenheid door een katalytische reactie wordt omgezet

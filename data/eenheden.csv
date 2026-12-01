@@ -1,0 +1,951 @@
+﻿eenheid_id;naam;symbool;USL;grootheid_id;referentiestelsel;opmerking
+ampere;ampère;A;;elektrische_stroom;si;
+attoampere;attoampère;aA;ampere[c=-18];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+attobecquerel;attobecquerel;aBq;becquerel[c=-18];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+attocandela;attocandela;acd;candela[c=-18];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+attocoulomb;attocoulomb;aC;coulomb[c=-18];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+attofarad;attofarad;aF;farad[c=-18];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+attogram;attogram;ag;gram[c=-18];massa;si;SI-prefix, exacte decimale verhouding.
+attogray;attogray;aGy;gray[c=-18];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+attohenry;attohenry;aH;henry[c=-18];inductantie;si;SI-prefix, exacte decimale verhouding.
+attohertz;attohertz;aHz;hertz[c=-18];frequentie;si;SI-prefix, exacte decimale verhouding.
+attojoule;attojoule;aJ;joule[c=-18];energie;si;SI-prefix, exacte decimale verhouding.
+attokatal;attokatal;akat;katal[c=-18];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+attokelvin;attokelvin;aK;kelvin[c=-18];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+attolumen;attolumen;alm;lumen[c=-18];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+attolux;attolux;alx;lux[c=-18];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+attometer;attometer;am;meter[c=-18];lengte;si;SI-prefix, exacte decimale verhouding.
+attomole;attomol;amol;mole[c=-18];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+attonewton;attonewton;aN;newton[c=-18];kracht;si;SI-prefix, exacte decimale verhouding.
+attoohm;attoohm;aΩ;ohm[c=-18];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+attopascal;attopascal;aPa;pascal[c=-18];druk;si;SI-prefix, exacte decimale verhouding.
+attoradian;attoradiaal;arad;radian[c=-18];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+attosecond;attoseconde;as;second[c=-18];tijd;si;SI-prefix, exacte decimale verhouding.
+attosiemens;attosiemens;aS;siemens[c=-18];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+attosievert;attosievert;aSv;sievert[c=-18];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+attosteradian;attosteradiaal;asr;steradian[c=-18];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+attotesla;attotesla;aT;tesla[c=-18];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+attovolt;attovolt;aV;volt[c=-18];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+attowatt;attowatt;aW;watt[c=-18];vermogen;si;SI-prefix, exacte decimale verhouding.
+attoweber;attoweber;aWb;weber[c=-18];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+becquerel;becquerel;Bq;;radioactiviteit;si;
+candela;candela;cd;;lichtsterkte;si;
+centiampere;centiampère;cA;ampere[c=-2];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+centibecquerel;centibecquerel;cBq;becquerel[c=-2];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+centicandela;centicandela;ccd;candela[c=-2];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+centicoulomb;centicoulomb;cC;coulomb[c=-2];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+centifarad;centifarad;cF;farad[c=-2];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+centigram;centigram;cg;gram[c=-2];massa;si;SI-prefix, exacte decimale verhouding.
+centigray;centigray;cGy;gray[c=-2];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+centihenry;centihenry;cH;henry[c=-2];inductantie;si;SI-prefix, exacte decimale verhouding.
+centihertz;centihertz;cHz;hertz[c=-2];frequentie;si;SI-prefix, exacte decimale verhouding.
+centijoule;centijoule;cJ;joule[c=-2];energie;si;SI-prefix, exacte decimale verhouding.
+centikatal;centikatal;ckat;katal[c=-2];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+centikelvin;centikelvin;cK;kelvin[c=-2];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+centilumen;centilumen;clm;lumen[c=-2];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+centilux;centilux;clx;lux[c=-2];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+centimeter;centimeter;cm;meter[c=-2];lengte;si;SI-prefix, exacte decimale verhouding.
+centimole;centimol;cmol;mole[c=-2];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+centinewton;centinewton;cN;newton[c=-2];kracht;si;SI-prefix, exacte decimale verhouding.
+centiohm;centiohm;cΩ;ohm[c=-2];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+centipascal;centipascal;cPa;pascal[c=-2];druk;si;SI-prefix, exacte decimale verhouding.
+centiradian;centiradiaal;crad;radian[c=-2];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+centisecond;centiseconde;cs;second[c=-2];tijd;si;SI-prefix, exacte decimale verhouding.
+centisiemens;centisiemens;cS;siemens[c=-2];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+centisievert;centisievert;cSv;sievert[c=-2];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+centisteradian;centisteradiaal;csr;steradian[c=-2];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+centitesla;centitesla;cT;tesla[c=-2];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+centivolt;centivolt;cV;volt[c=-2];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+centiwatt;centiwatt;cW;watt[c=-2];vermogen;si;SI-prefix, exacte decimale verhouding.
+centiweber;centiweber;cWb;weber[c=-2];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+coulomb;coulomb;C;;elektrische_lading;si;
+decaampere;decaampère;daA;ampere[c=1];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+decabecquerel;decabecquerel;daBq;becquerel[c=1];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+decacandela;decacandela;dacd;candela[c=1];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+decacoulomb;decacoulomb;daC;coulomb[c=1];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+decafarad;decafarad;daF;farad[c=1];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+decagram;decagram;dag;gram[c=1];massa;si;SI-prefix, exacte decimale verhouding.
+decagray;decagray;daGy;gray[c=1];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+decahenry;decahenry;daH;henry[c=1];inductantie;si;SI-prefix, exacte decimale verhouding.
+decahertz;decahertz;daHz;hertz[c=1];frequentie;si;SI-prefix, exacte decimale verhouding.
+decajoule;decajoule;daJ;joule[c=1];energie;si;SI-prefix, exacte decimale verhouding.
+decakatal;decakatal;dakat;katal[c=1];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+decakelvin;decakelvin;daK;kelvin[c=1];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+decalumen;decalumen;dalm;lumen[c=1];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+decalux;decalux;dalx;lux[c=1];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+decameter;decameter;dam;meter[c=1];lengte;si;SI-prefix, exacte decimale verhouding.
+decamole;decamol;damol;mole[c=1];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+decanewton;decanewton;daN;newton[c=1];kracht;si;SI-prefix, exacte decimale verhouding.
+decaohm;decaohm;daΩ;ohm[c=1];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+decapascal;decapascal;daPa;pascal[c=1];druk;si;SI-prefix, exacte decimale verhouding.
+decaradian;decaradiaal;darad;radian[c=1];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+decasecond;decaseconde;das;second[c=1];tijd;si;SI-prefix, exacte decimale verhouding.
+decasiemens;decasiemens;daS;siemens[c=1];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+decasievert;decasievert;daSv;sievert[c=1];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+decasteradian;decasteradiaal;dasr;steradian[c=1];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+decatesla;decatesla;daT;tesla[c=1];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+decavolt;decavolt;daV;volt[c=1];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+decawatt;decawatt;daW;watt[c=1];vermogen;si;SI-prefix, exacte decimale verhouding.
+decaweber;decaweber;daWb;weber[c=1];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+deciampere;deciampère;dA;ampere[c=-1];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+decibecquerel;decibecquerel;dBq;becquerel[c=-1];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+decicandela;decicandela;dcd;candela[c=-1];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+decicoulomb;decicoulomb;dC;coulomb[c=-1];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+decifarad;decifarad;dF;farad[c=-1];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+decigram;decigram;dg;gram[c=-1];massa;si;SI-prefix, exacte decimale verhouding.
+decigray;decigray;dGy;gray[c=-1];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+decihenry;decihenry;dH;henry[c=-1];inductantie;si;SI-prefix, exacte decimale verhouding.
+decihertz;decihertz;dHz;hertz[c=-1];frequentie;si;SI-prefix, exacte decimale verhouding.
+decijoule;decijoule;dJ;joule[c=-1];energie;si;SI-prefix, exacte decimale verhouding.
+decikatal;decikatal;dkat;katal[c=-1];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+decikelvin;decikelvin;dK;kelvin[c=-1];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+decilumen;decilumen;dlm;lumen[c=-1];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+decilux;decilux;dlx;lux[c=-1];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+decimeter;decimeter;dm;meter[c=-1];lengte;si;SI-prefix, exacte decimale verhouding.
+decimole;decimol;dmol;mole[c=-1];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+decinewton;decinewton;dN;newton[c=-1];kracht;si;SI-prefix, exacte decimale verhouding.
+deciohm;deciohm;dΩ;ohm[c=-1];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+decipascal;decipascal;dPa;pascal[c=-1];druk;si;SI-prefix, exacte decimale verhouding.
+deciradian;deciradiaal;drad;radian[c=-1];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+decisecond;deciseconde;ds;second[c=-1];tijd;si;SI-prefix, exacte decimale verhouding.
+decisiemens;decisiemens;dS;siemens[c=-1];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+decisievert;decisievert;dSv;sievert[c=-1];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+decisteradian;decisteradiaal;dsr;steradian[c=-1];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+decitesla;decitesla;dT;tesla[c=-1];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+decivolt;decivolt;dV;volt[c=-1];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+deciwatt;deciwatt;dW;watt[c=-1];vermogen;si;SI-prefix, exacte decimale verhouding.
+deciweber;deciweber;dWb;weber[c=-1];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+degree_celsius;graad Celsius;°C;;celsius_temperatuur;si;"Temperatuurschaal met offset: T in °C = T in K - 273,15; niet als zuivere schaalfactor in USL weer te geven."
+exaampere;exaampère;EA;ampere[c=18];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+exabecquerel;exabecquerel;EBq;becquerel[c=18];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+exacandela;exacandela;Ecd;candela[c=18];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+exacoulomb;exacoulomb;EC;coulomb[c=18];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+exafarad;exafarad;EF;farad[c=18];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+exagram;exagram;Eg;gram[c=18];massa;si;SI-prefix, exacte decimale verhouding.
+exagray;exagray;EGy;gray[c=18];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+exahenry;exahenry;EH;henry[c=18];inductantie;si;SI-prefix, exacte decimale verhouding.
+exahertz;exahertz;EHz;hertz[c=18];frequentie;si;SI-prefix, exacte decimale verhouding.
+exajoule;exajoule;EJ;joule[c=18];energie;si;SI-prefix, exacte decimale verhouding.
+exakatal;exakatal;Ekat;katal[c=18];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+exakelvin;exakelvin;EK;kelvin[c=18];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+exalumen;exalumen;Elm;lumen[c=18];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+exalux;exalux;Elx;lux[c=18];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+exameter;exameter;Em;meter[c=18];lengte;si;SI-prefix, exacte decimale verhouding.
+examole;examol;Emol;mole[c=18];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+exanewton;exanewton;EN;newton[c=18];kracht;si;SI-prefix, exacte decimale verhouding.
+exaohm;exaohm;EΩ;ohm[c=18];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+exapascal;exapascal;EPa;pascal[c=18];druk;si;SI-prefix, exacte decimale verhouding.
+exaradian;exaradiaal;Erad;radian[c=18];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+exasecond;exaseconde;Es;second[c=18];tijd;si;SI-prefix, exacte decimale verhouding.
+exasiemens;exasiemens;ES;siemens[c=18];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+exasievert;exasievert;ESv;sievert[c=18];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+exasteradian;exasteradiaal;Esr;steradian[c=18];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+exatesla;exatesla;ET;tesla[c=18];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+exavolt;exavolt;EV;volt[c=18];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+exawatt;exawatt;EW;watt[c=18];vermogen;si;SI-prefix, exacte decimale verhouding.
+exaweber;exaweber;EWb;weber[c=18];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+farad;farad;F;;elektrische_capaciteit;si;
+femtoampere;femtoampère;fA;ampere[c=-15];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+femtobecquerel;femtobecquerel;fBq;becquerel[c=-15];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+femtocandela;femtocandela;fcd;candela[c=-15];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+femtocoulomb;femtocoulomb;fC;coulomb[c=-15];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+femtofarad;femtofarad;fF;farad[c=-15];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+femtogram;femtogram;fg;gram[c=-15];massa;si;SI-prefix, exacte decimale verhouding.
+femtogray;femtogray;fGy;gray[c=-15];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+femtohenry;femtohenry;fH;henry[c=-15];inductantie;si;SI-prefix, exacte decimale verhouding.
+femtohertz;femtohertz;fHz;hertz[c=-15];frequentie;si;SI-prefix, exacte decimale verhouding.
+femtojoule;femtojoule;fJ;joule[c=-15];energie;si;SI-prefix, exacte decimale verhouding.
+femtokatal;femtokatal;fkat;katal[c=-15];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+femtokelvin;femtokelvin;fK;kelvin[c=-15];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+femtolumen;femtolumen;flm;lumen[c=-15];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+femtolux;femtolux;flx;lux[c=-15];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+femtometer;femtometer;fm;meter[c=-15];lengte;si;SI-prefix, exacte decimale verhouding.
+femtomole;femtomol;fmol;mole[c=-15];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+femtonewton;femtonewton;fN;newton[c=-15];kracht;si;SI-prefix, exacte decimale verhouding.
+femtoohm;femtoohm;fΩ;ohm[c=-15];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+femtopascal;femtopascal;fPa;pascal[c=-15];druk;si;SI-prefix, exacte decimale verhouding.
+femtoradian;femtoradiaal;frad;radian[c=-15];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+femtosecond;femtoseconde;fs;second[c=-15];tijd;si;SI-prefix, exacte decimale verhouding.
+femtosiemens;femtosiemens;fS;siemens[c=-15];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+femtosievert;femtosievert;fSv;sievert[c=-15];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+femtosteradian;femtosteradiaal;fsr;steradian[c=-15];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+femtotesla;femtotesla;fT;tesla[c=-15];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+femtovolt;femtovolt;fV;volt[c=-15];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+femtowatt;femtowatt;fW;watt[c=-15];vermogen;si;SI-prefix, exacte decimale verhouding.
+femtoweber;femtoweber;fWb;weber[c=-15];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+gigaampere;gigaampère;GA;ampere[c=9];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+gigabecquerel;gigabecquerel;GBq;becquerel[c=9];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+gigacandela;gigacandela;Gcd;candela[c=9];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+gigacoulomb;gigacoulomb;GC;coulomb[c=9];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+gigafarad;gigafarad;GF;farad[c=9];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+gigagram;gigagram;Gg;gram[c=9];massa;si;SI-prefix, exacte decimale verhouding.
+gigagray;gigagray;GGy;gray[c=9];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+gigahenry;gigahenry;GH;henry[c=9];inductantie;si;SI-prefix, exacte decimale verhouding.
+gigahertz;gigahertz;GHz;hertz[c=9];frequentie;si;SI-prefix, exacte decimale verhouding.
+gigajoule;gigajoule;GJ;joule[c=9];energie;si;SI-prefix, exacte decimale verhouding.
+gigakatal;gigakatal;Gkat;katal[c=9];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+gigakelvin;gigakelvin;GK;kelvin[c=9];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+gigalumen;gigalumen;Glm;lumen[c=9];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+gigalux;gigalux;Glx;lux[c=9];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+gigameter;gigameter;Gm;meter[c=9];lengte;si;SI-prefix, exacte decimale verhouding.
+gigamole;gigamol;Gmol;mole[c=9];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+giganewton;giganewton;GN;newton[c=9];kracht;si;SI-prefix, exacte decimale verhouding.
+gigaohm;gigaohm;GΩ;ohm[c=9];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+gigapascal;gigapascal;GPa;pascal[c=9];druk;si;SI-prefix, exacte decimale verhouding.
+gigaradian;gigaradiaal;Grad;radian[c=9];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+gigasecond;gigaseconde;Gs;second[c=9];tijd;si;SI-prefix, exacte decimale verhouding.
+gigasiemens;gigasiemens;GS;siemens[c=9];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+gigasievert;gigasievert;GSv;sievert[c=9];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+gigasteradian;gigasteradiaal;Gsr;steradian[c=9];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+gigatesla;gigatesla;GT;tesla[c=9];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+gigavolt;gigavolt;GV;volt[c=9];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+gigawatt;gigawatt;GW;watt[c=9];vermogen;si;SI-prefix, exacte decimale verhouding.
+gigaweber;gigaweber;GWb;weber[c=9];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+gram;gram;g;kilogram[c=-3];massa;si;SI-prefixen voor massa worden aan gram gekoppeld.
+gray;gray;Gy;;geabsorbeerde_dosis;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+hectoampere;hectoampère;hA;ampere[c=2];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+hectobecquerel;hectobecquerel;hBq;becquerel[c=2];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+hectocandela;hectocandela;hcd;candela[c=2];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+hectocoulomb;hectocoulomb;hC;coulomb[c=2];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+hectofarad;hectofarad;hF;farad[c=2];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+hectogram;hectogram;hg;gram[c=2];massa;si;SI-prefix, exacte decimale verhouding.
+hectogray;hectogray;hGy;gray[c=2];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+hectohenry;hectohenry;hH;henry[c=2];inductantie;si;SI-prefix, exacte decimale verhouding.
+hectohertz;hectohertz;hHz;hertz[c=2];frequentie;si;SI-prefix, exacte decimale verhouding.
+hectojoule;hectojoule;hJ;joule[c=2];energie;si;SI-prefix, exacte decimale verhouding.
+hectokatal;hectokatal;hkat;katal[c=2];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+hectokelvin;hectokelvin;hK;kelvin[c=2];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+hectolumen;hectolumen;hlm;lumen[c=2];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+hectolux;hectolux;hlx;lux[c=2];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+hectometer;hectometer;hm;meter[c=2];lengte;si;SI-prefix, exacte decimale verhouding.
+hectomole;hectomol;hmol;mole[c=2];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+hectonewton;hectonewton;hN;newton[c=2];kracht;si;SI-prefix, exacte decimale verhouding.
+hectoohm;hectoohm;hΩ;ohm[c=2];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+hectopascal;hectopascal;hPa;pascal[c=2];druk;si;SI-prefix, exacte decimale verhouding.
+hectoradian;hectoradiaal;hrad;radian[c=2];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+hectosecond;hectoseconde;hs;second[c=2];tijd;si;SI-prefix, exacte decimale verhouding.
+hectosiemens;hectosiemens;hS;siemens[c=2];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+hectosievert;hectosievert;hSv;sievert[c=2];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+hectosteradian;hectosteradiaal;hsr;steradian[c=2];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+hectotesla;hectotesla;hT;tesla[c=2];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+hectovolt;hectovolt;hV;volt[c=2];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+hectowatt;hectowatt;hW;watt[c=2];vermogen;si;SI-prefix, exacte decimale verhouding.
+hectoweber;hectoweber;hWb;weber[c=2];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+henry;henry;H;;inductantie;si;
+hertz;hertz;Hz;;frequentie;si;
+joule;joule;J;;energie;si;
+katal;katal;kat;;katalytische_activiteit;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+kelvin;kelvin;K;;thermodynamische_temperatuur;si;
+kiloampere;kiloampère;kA;ampere[c=3];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+kilobecquerel;kilobecquerel;kBq;becquerel[c=3];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+kilocandela;kilocandela;kcd;candela[c=3];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+kilocoulomb;kilocoulomb;kC;coulomb[c=3];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+kilofarad;kilofarad;kF;farad[c=3];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+kilogram;kilogram;kg;;massa;si;SI-basiseenheid voor massa.
+kilogray;kilogray;kGy;gray[c=3];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+kilohenry;kilohenry;kH;henry[c=3];inductantie;si;SI-prefix, exacte decimale verhouding.
+kilohertz;kilohertz;kHz;hertz[c=3];frequentie;si;SI-prefix, exacte decimale verhouding.
+kilojoule;kilojoule;kJ;joule[c=3];energie;si;SI-prefix, exacte decimale verhouding.
+kilokatal;kilokatal;kkat;katal[c=3];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+kilokelvin;kilokelvin;kK;kelvin[c=3];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+kilolumen;kilolumen;klm;lumen[c=3];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+kilolux;kilolux;klx;lux[c=3];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+kilometer;kilometer;km;meter[c=3];lengte;si;SI-prefix, exacte decimale verhouding.
+kilomole;kilomol;kmol;mole[c=3];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+kilonewton;kilonewton;kN;newton[c=3];kracht;si;SI-prefix, exacte decimale verhouding.
+kiloohm;kiloohm;kΩ;ohm[c=3];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+kilopascal;kilopascal;kPa;pascal[c=3];druk;si;SI-prefix, exacte decimale verhouding.
+kiloradian;kiloradiaal;krad;radian[c=3];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+kilosecond;kiloseconde;ks;second[c=3];tijd;si;SI-prefix, exacte decimale verhouding.
+kilosiemens;kilosiemens;kS;siemens[c=3];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+kilosievert;kilosievert;kSv;sievert[c=3];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+kilosteradian;kilosteradiaal;ksr;steradian[c=3];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+kilotesla;kilotesla;kT;tesla[c=3];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+kilovolt;kilovolt;kV;volt[c=3];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+kilowatt;kilowatt;kW;watt[c=3];vermogen;si;SI-prefix, exacte decimale verhouding.
+kiloweber;kiloweber;kWb;weber[c=3];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+lumen;lumen;lm;;lichtstroom;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+lux;lux;lx;;verlichtingssterkte;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+megaampere;megaampère;MA;ampere[c=6];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+megabecquerel;megabecquerel;MBq;becquerel[c=6];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+megacandela;megacandela;Mcd;candela[c=6];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+megacoulomb;megacoulomb;MC;coulomb[c=6];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+megafarad;megafarad;MF;farad[c=6];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+megagram;megagram;Mg;gram[c=6];massa;si;SI-prefix, exacte decimale verhouding.
+megagray;megagray;MGy;gray[c=6];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+megahenry;megahenry;MH;henry[c=6];inductantie;si;SI-prefix, exacte decimale verhouding.
+megahertz;megahertz;MHz;hertz[c=6];frequentie;si;SI-prefix, exacte decimale verhouding.
+megajoule;megajoule;MJ;joule[c=6];energie;si;SI-prefix, exacte decimale verhouding.
+megakatal;megakatal;Mkat;katal[c=6];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+megakelvin;megakelvin;MK;kelvin[c=6];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+megalumen;megalumen;Mlm;lumen[c=6];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+megalux;megalux;Mlx;lux[c=6];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+megameter;megameter;Mm;meter[c=6];lengte;si;SI-prefix, exacte decimale verhouding.
+megamole;megamol;Mmol;mole[c=6];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+meganewton;meganewton;MN;newton[c=6];kracht;si;SI-prefix, exacte decimale verhouding.
+megaohm;megaohm;MΩ;ohm[c=6];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+megapascal;megapascal;MPa;pascal[c=6];druk;si;SI-prefix, exacte decimale verhouding.
+megaradian;megaradiaal;Mrad;radian[c=6];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+megasecond;megaseconde;Ms;second[c=6];tijd;si;SI-prefix, exacte decimale verhouding.
+megasiemens;megasiemens;MS;siemens[c=6];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+megasievert;megasievert;MSv;sievert[c=6];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+megasteradian;megasteradiaal;Msr;steradian[c=6];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+megatesla;megatesla;MT;tesla[c=6];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+megavolt;megavolt;MV;volt[c=6];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+megawatt;megawatt;MW;watt[c=6];vermogen;si;SI-prefix, exacte decimale verhouding.
+megaweber;megaweber;MWb;weber[c=6];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+meter;meter;m;;lengte;si;
+microampere;microampère;µA;ampere[c=-6];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+microbecquerel;microbecquerel;µBq;becquerel[c=-6];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+microcandela;microcandela;µcd;candela[c=-6];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+microcoulomb;microcoulomb;µC;coulomb[c=-6];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+microfarad;microfarad;µF;farad[c=-6];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+microgram;microgram;µg;gram[c=-6];massa;si;SI-prefix, exacte decimale verhouding.
+microgray;microgray;µGy;gray[c=-6];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+microhenry;microhenry;µH;henry[c=-6];inductantie;si;SI-prefix, exacte decimale verhouding.
+microhertz;microhertz;µHz;hertz[c=-6];frequentie;si;SI-prefix, exacte decimale verhouding.
+microjoule;microjoule;µJ;joule[c=-6];energie;si;SI-prefix, exacte decimale verhouding.
+microkatal;microkatal;µkat;katal[c=-6];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+microkelvin;microkelvin;µK;kelvin[c=-6];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+microlumen;microlumen;µlm;lumen[c=-6];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+microlux;microlux;µlx;lux[c=-6];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+micrometer;micrometer;µm;meter[c=-6];lengte;si;SI-prefix, exacte decimale verhouding.
+micromole;micromol;µmol;mole[c=-6];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+micronewton;micronewton;µN;newton[c=-6];kracht;si;SI-prefix, exacte decimale verhouding.
+microohm;microohm;µΩ;ohm[c=-6];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+micropascal;micropascal;µPa;pascal[c=-6];druk;si;SI-prefix, exacte decimale verhouding.
+microradian;microradiaal;µrad;radian[c=-6];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+microsecond;microseconde;µs;second[c=-6];tijd;si;SI-prefix, exacte decimale verhouding.
+microsiemens;microsiemens;µS;siemens[c=-6];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+microsievert;microsievert;µSv;sievert[c=-6];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+microsteradian;microsteradiaal;µsr;steradian[c=-6];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+microtesla;microtesla;µT;tesla[c=-6];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+microvolt;microvolt;µV;volt[c=-6];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+microwatt;microwatt;µW;watt[c=-6];vermogen;si;SI-prefix, exacte decimale verhouding.
+microweber;microweber;µWb;weber[c=-6];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+milliampere;milliampère;mA;ampere[c=-3];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+millibecquerel;millibecquerel;mBq;becquerel[c=-3];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+millicandela;millicandela;mcd;candela[c=-3];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+millicoulomb;millicoulomb;mC;coulomb[c=-3];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+millifarad;millifarad;mF;farad[c=-3];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+milligram;milligram;mg;gram[c=-3];massa;si;SI-prefix, exacte decimale verhouding.
+milligray;milligray;mGy;gray[c=-3];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+millihenry;millihenry;mH;henry[c=-3];inductantie;si;SI-prefix, exacte decimale verhouding.
+millihertz;millihertz;mHz;hertz[c=-3];frequentie;si;SI-prefix, exacte decimale verhouding.
+millijoule;millijoule;mJ;joule[c=-3];energie;si;SI-prefix, exacte decimale verhouding.
+millikatal;millikatal;mkat;katal[c=-3];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+millikelvin;millikelvin;mK;kelvin[c=-3];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+millilumen;millilumen;mlm;lumen[c=-3];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+millilux;millilux;mlx;lux[c=-3];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+millimeter;millimeter;mm;meter[c=-3];lengte;si;SI-prefix, exacte decimale verhouding.
+millimole;millimol;mmol;mole[c=-3];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+millinewton;millinewton;mN;newton[c=-3];kracht;si;SI-prefix, exacte decimale verhouding.
+milliohm;milliohm;mΩ;ohm[c=-3];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+millipascal;millipascal;mPa;pascal[c=-3];druk;si;SI-prefix, exacte decimale verhouding.
+milliradian;milliradiaal;mrad;radian[c=-3];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+millisecond;milliseconde;ms;second[c=-3];tijd;si;SI-prefix, exacte decimale verhouding.
+millisiemens;millisiemens;mS;siemens[c=-3];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+millisievert;millisievert;mSv;sievert[c=-3];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+millisteradian;millisteradiaal;msr;steradian[c=-3];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+millitesla;millitesla;mT;tesla[c=-3];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+millivolt;millivolt;mV;volt[c=-3];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+milliwatt;milliwatt;mW;watt[c=-3];vermogen;si;SI-prefix, exacte decimale verhouding.
+milliweber;milliweber;mWb;weber[c=-3];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+mole;mol;mol;;hoeveelheid_stof;si;
+nanoampere;nanoampère;nA;ampere[c=-9];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+nanobecquerel;nanobecquerel;nBq;becquerel[c=-9];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+nanocandela;nanocandela;ncd;candela[c=-9];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+nanocoulomb;nanocoulomb;nC;coulomb[c=-9];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+nanofarad;nanofarad;nF;farad[c=-9];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+nanogram;nanogram;ng;gram[c=-9];massa;si;SI-prefix, exacte decimale verhouding.
+nanogray;nanogray;nGy;gray[c=-9];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+nanohenry;nanohenry;nH;henry[c=-9];inductantie;si;SI-prefix, exacte decimale verhouding.
+nanohertz;nanohertz;nHz;hertz[c=-9];frequentie;si;SI-prefix, exacte decimale verhouding.
+nanojoule;nanojoule;nJ;joule[c=-9];energie;si;SI-prefix, exacte decimale verhouding.
+nanokatal;nanokatal;nkat;katal[c=-9];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+nanokelvin;nanokelvin;nK;kelvin[c=-9];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+nanolumen;nanolumen;nlm;lumen[c=-9];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+nanolux;nanolux;nlx;lux[c=-9];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+nanometer;nanometer;nm;meter[c=-9];lengte;si;SI-prefix, exacte decimale verhouding.
+nanomole;nanomol;nmol;mole[c=-9];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+nanonewton;nanonewton;nN;newton[c=-9];kracht;si;SI-prefix, exacte decimale verhouding.
+nanoohm;nanoohm;nΩ;ohm[c=-9];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+nanopascal;nanopascal;nPa;pascal[c=-9];druk;si;SI-prefix, exacte decimale verhouding.
+nanoradian;nanoradiaal;nrad;radian[c=-9];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+nanosecond;nanoseconde;ns;second[c=-9];tijd;si;SI-prefix, exacte decimale verhouding.
+nanosiemens;nanosiemens;nS;siemens[c=-9];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+nanosievert;nanosievert;nSv;sievert[c=-9];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+nanosteradian;nanosteradiaal;nsr;steradian[c=-9];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+nanotesla;nanotesla;nT;tesla[c=-9];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+nanovolt;nanovolt;nV;volt[c=-9];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+nanowatt;nanowatt;nW;watt[c=-9];vermogen;si;SI-prefix, exacte decimale verhouding.
+nanoweber;nanoweber;nWb;weber[c=-9];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+newton;newton;N;;kracht;si;
+ohm;ohm;Ω;;elektrische_weerstand;si;
+pascal;pascal;Pa;;druk;si;
+petaampere;petaampère;PA;ampere[c=15];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+petabecquerel;petabecquerel;PBq;becquerel[c=15];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+petacandela;petacandela;Pcd;candela[c=15];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+petacoulomb;petacoulomb;PC;coulomb[c=15];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+petafarad;petafarad;PF;farad[c=15];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+petagram;petagram;Pg;gram[c=15];massa;si;SI-prefix, exacte decimale verhouding.
+petagray;petagray;PGy;gray[c=15];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+petahenry;petahenry;PH;henry[c=15];inductantie;si;SI-prefix, exacte decimale verhouding.
+petahertz;petahertz;PHz;hertz[c=15];frequentie;si;SI-prefix, exacte decimale verhouding.
+petajoule;petajoule;PJ;joule[c=15];energie;si;SI-prefix, exacte decimale verhouding.
+petakatal;petakatal;Pkat;katal[c=15];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+petakelvin;petakelvin;PK;kelvin[c=15];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+petalumen;petalumen;Plm;lumen[c=15];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+petalux;petalux;Plx;lux[c=15];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+petameter;petameter;Pm;meter[c=15];lengte;si;SI-prefix, exacte decimale verhouding.
+petamole;petamol;Pmol;mole[c=15];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+petanewton;petanewton;PN;newton[c=15];kracht;si;SI-prefix, exacte decimale verhouding.
+petaohm;petaohm;PΩ;ohm[c=15];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+petapascal;petapascal;PPa;pascal[c=15];druk;si;SI-prefix, exacte decimale verhouding.
+petaradian;petaradiaal;Prad;radian[c=15];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+petasecond;petaseconde;Ps;second[c=15];tijd;si;SI-prefix, exacte decimale verhouding.
+petasiemens;petasiemens;PS;siemens[c=15];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+petasievert;petasievert;PSv;sievert[c=15];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+petasteradian;petasteradiaal;Psr;steradian[c=15];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+petatesla;petatesla;PT;tesla[c=15];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+petavolt;petavolt;PV;volt[c=15];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+petawatt;petawatt;PW;watt[c=15];vermogen;si;SI-prefix, exacte decimale verhouding.
+petaweber;petaweber;PWb;weber[c=15];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+picoampere;picoampère;pA;ampere[c=-12];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+picobecquerel;picobecquerel;pBq;becquerel[c=-12];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+picocandela;picocandela;pcd;candela[c=-12];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+picocoulomb;picocoulomb;pC;coulomb[c=-12];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+picofarad;picofarad;pF;farad[c=-12];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+picogram;picogram;pg;gram[c=-12];massa;si;SI-prefix, exacte decimale verhouding.
+picogray;picogray;pGy;gray[c=-12];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+picohenry;picohenry;pH;henry[c=-12];inductantie;si;SI-prefix, exacte decimale verhouding.
+picohertz;picohertz;pHz;hertz[c=-12];frequentie;si;SI-prefix, exacte decimale verhouding.
+picojoule;picojoule;pJ;joule[c=-12];energie;si;SI-prefix, exacte decimale verhouding.
+picokatal;picokatal;pkat;katal[c=-12];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+picokelvin;picokelvin;pK;kelvin[c=-12];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+picolumen;picolumen;plm;lumen[c=-12];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+picolux;picolux;plx;lux[c=-12];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+picometer;picometer;pm;meter[c=-12];lengte;si;SI-prefix, exacte decimale verhouding.
+picomole;picomol;pmol;mole[c=-12];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+piconewton;piconewton;pN;newton[c=-12];kracht;si;SI-prefix, exacte decimale verhouding.
+picoohm;picoohm;pΩ;ohm[c=-12];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+picopascal;picopascal;pPa;pascal[c=-12];druk;si;SI-prefix, exacte decimale verhouding.
+picoradian;picoradiaal;prad;radian[c=-12];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+picosecond;picoseconde;ps;second[c=-12];tijd;si;SI-prefix, exacte decimale verhouding.
+picosiemens;picosiemens;pS;siemens[c=-12];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+picosievert;picosievert;pSv;sievert[c=-12];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+picosteradian;picosteradiaal;psr;steradian[c=-12];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+picotesla;picotesla;pT;tesla[c=-12];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+picovolt;picovolt;pV;volt[c=-12];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+picowatt;picowatt;pW;watt[c=-12];vermogen;si;SI-prefix, exacte decimale verhouding.
+picoweber;picoweber;pWb;weber[c=-12];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+quectoampere;quectoampère;qA;ampere[c=-30];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+quectobecquerel;quectobecquerel;qBq;becquerel[c=-30];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+quectocandela;quectocandela;qcd;candela[c=-30];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+quectocoulomb;quectocoulomb;qC;coulomb[c=-30];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+quectofarad;quectofarad;qF;farad[c=-30];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+quectogram;quectogram;qg;gram[c=-30];massa;si;SI-prefix, exacte decimale verhouding.
+quectogray;quectogray;qGy;gray[c=-30];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+quectohenry;quectohenry;qH;henry[c=-30];inductantie;si;SI-prefix, exacte decimale verhouding.
+quectohertz;quectohertz;qHz;hertz[c=-30];frequentie;si;SI-prefix, exacte decimale verhouding.
+quectojoule;quectojoule;qJ;joule[c=-30];energie;si;SI-prefix, exacte decimale verhouding.
+quectokatal;quectokatal;qkat;katal[c=-30];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+quectokelvin;quectokelvin;qK;kelvin[c=-30];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+quectolumen;quectolumen;qlm;lumen[c=-30];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+quectolux;quectolux;qlx;lux[c=-30];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+quectometer;quectometer;qm;meter[c=-30];lengte;si;SI-prefix, exacte decimale verhouding.
+quectomole;quectomol;qmol;mole[c=-30];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+quectonewton;quectonewton;qN;newton[c=-30];kracht;si;SI-prefix, exacte decimale verhouding.
+quectoohm;quectoohm;qΩ;ohm[c=-30];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+quectopascal;quectopascal;qPa;pascal[c=-30];druk;si;SI-prefix, exacte decimale verhouding.
+quectoradian;quectoradiaal;qrad;radian[c=-30];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+quectosecond;quectoseconde;qs;second[c=-30];tijd;si;SI-prefix, exacte decimale verhouding.
+quectosiemens;quectosiemens;qS;siemens[c=-30];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+quectosievert;quectosievert;qSv;sievert[c=-30];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+quectosteradian;quectosteradiaal;qsr;steradian[c=-30];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+quectotesla;quectotesla;qT;tesla[c=-30];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+quectovolt;quectovolt;qV;volt[c=-30];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+quectowatt;quectowatt;qW;watt[c=-30];vermogen;si;SI-prefix, exacte decimale verhouding.
+quectoweber;quectoweber;qWb;weber[c=-30];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+quettaampere;quettaampère;QA;ampere[c=30];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+quettabecquerel;quettabecquerel;QBq;becquerel[c=30];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+quettacandela;quettacandela;Qcd;candela[c=30];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+quettacoulomb;quettacoulomb;QC;coulomb[c=30];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+quettafarad;quettafarad;QF;farad[c=30];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+quettagram;quettagram;Qg;gram[c=30];massa;si;SI-prefix, exacte decimale verhouding.
+quettagray;quettagray;QGy;gray[c=30];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+quettahenry;quettahenry;QH;henry[c=30];inductantie;si;SI-prefix, exacte decimale verhouding.
+quettahertz;quettahertz;QHz;hertz[c=30];frequentie;si;SI-prefix, exacte decimale verhouding.
+quettajoule;quettajoule;QJ;joule[c=30];energie;si;SI-prefix, exacte decimale verhouding.
+quettakatal;quettakatal;Qkat;katal[c=30];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+quettakelvin;quettakelvin;QK;kelvin[c=30];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+quettalumen;quettalumen;Qlm;lumen[c=30];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+quettalux;quettalux;Qlx;lux[c=30];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+quettameter;quettameter;Qm;meter[c=30];lengte;si;SI-prefix, exacte decimale verhouding.
+quettamole;quettamol;Qmol;mole[c=30];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+quettanewton;quettanewton;QN;newton[c=30];kracht;si;SI-prefix, exacte decimale verhouding.
+quettaohm;quettaohm;QΩ;ohm[c=30];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+quettapascal;quettapascal;QPa;pascal[c=30];druk;si;SI-prefix, exacte decimale verhouding.
+quettaradian;quettaradiaal;Qrad;radian[c=30];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+quettasecond;quettaseconde;Qs;second[c=30];tijd;si;SI-prefix, exacte decimale verhouding.
+quettasiemens;quettasiemens;QS;siemens[c=30];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+quettasievert;quettasievert;QSv;sievert[c=30];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+quettasteradian;quettasteradiaal;Qsr;steradian[c=30];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+quettatesla;quettatesla;QT;tesla[c=30];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+quettavolt;quettavolt;QV;volt[c=30];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+quettawatt;quettawatt;QW;watt[c=30];vermogen;si;SI-prefix, exacte decimale verhouding.
+quettaweber;quettaweber;QWb;weber[c=30];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+radian;radiaal;rad;;vlakke_hoek;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+ronnaampere;ronnaampère;RA;ampere[c=27];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+ronnabecquerel;ronnabecquerel;RBq;becquerel[c=27];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+ronnacandela;ronnacandela;Rcd;candela[c=27];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+ronnacoulomb;ronnacoulomb;RC;coulomb[c=27];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+ronnafarad;ronnafarad;RF;farad[c=27];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+ronnagram;ronnagram;Rg;gram[c=27];massa;si;SI-prefix, exacte decimale verhouding.
+ronnagray;ronnagray;RGy;gray[c=27];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+ronnahenry;ronnahenry;RH;henry[c=27];inductantie;si;SI-prefix, exacte decimale verhouding.
+ronnahertz;ronnahertz;RHz;hertz[c=27];frequentie;si;SI-prefix, exacte decimale verhouding.
+ronnajoule;ronnajoule;RJ;joule[c=27];energie;si;SI-prefix, exacte decimale verhouding.
+ronnakatal;ronnakatal;Rkat;katal[c=27];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+ronnakelvin;ronnakelvin;RK;kelvin[c=27];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+ronnalumen;ronnalumen;Rlm;lumen[c=27];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+ronnalux;ronnalux;Rlx;lux[c=27];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+ronnameter;ronnameter;Rm;meter[c=27];lengte;si;SI-prefix, exacte decimale verhouding.
+ronnamole;ronnamol;Rmol;mole[c=27];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+ronnanewton;ronnanewton;RN;newton[c=27];kracht;si;SI-prefix, exacte decimale verhouding.
+ronnaohm;ronnaohm;RΩ;ohm[c=27];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+ronnapascal;ronnapascal;RPa;pascal[c=27];druk;si;SI-prefix, exacte decimale verhouding.
+ronnaradian;ronnaradiaal;Rrad;radian[c=27];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+ronnasecond;ronnaseconde;Rs;second[c=27];tijd;si;SI-prefix, exacte decimale verhouding.
+ronnasiemens;ronnasiemens;RS;siemens[c=27];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+ronnasievert;ronnasievert;RSv;sievert[c=27];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+ronnasteradian;ronnasteradiaal;Rsr;steradian[c=27];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+ronnatesla;ronnatesla;RT;tesla[c=27];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+ronnavolt;ronnavolt;RV;volt[c=27];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+ronnawatt;ronnawatt;RW;watt[c=27];vermogen;si;SI-prefix, exacte decimale verhouding.
+ronnaweber;ronnaweber;RWb;weber[c=27];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+rontoampere;rontoampère;rA;ampere[c=-27];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+rontobecquerel;rontobecquerel;rBq;becquerel[c=-27];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+rontocandela;rontocandela;rcd;candela[c=-27];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+rontocoulomb;rontocoulomb;rC;coulomb[c=-27];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+rontofarad;rontofarad;rF;farad[c=-27];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+rontogram;rontogram;rg;gram[c=-27];massa;si;SI-prefix, exacte decimale verhouding.
+rontogray;rontogray;rGy;gray[c=-27];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+rontohenry;rontohenry;rH;henry[c=-27];inductantie;si;SI-prefix, exacte decimale verhouding.
+rontohertz;rontohertz;rHz;hertz[c=-27];frequentie;si;SI-prefix, exacte decimale verhouding.
+rontojoule;rontojoule;rJ;joule[c=-27];energie;si;SI-prefix, exacte decimale verhouding.
+rontokatal;rontokatal;rkat;katal[c=-27];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+rontokelvin;rontokelvin;rK;kelvin[c=-27];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+rontolumen;rontolumen;rlm;lumen[c=-27];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+rontolux;rontolux;rlx;lux[c=-27];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+rontometer;rontometer;rm;meter[c=-27];lengte;si;SI-prefix, exacte decimale verhouding.
+rontomole;rontomol;rmol;mole[c=-27];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+rontonewton;rontonewton;rN;newton[c=-27];kracht;si;SI-prefix, exacte decimale verhouding.
+rontoohm;rontoohm;rΩ;ohm[c=-27];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+rontopascal;rontopascal;rPa;pascal[c=-27];druk;si;SI-prefix, exacte decimale verhouding.
+rontoradian;rontoradiaal;rrad;radian[c=-27];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+rontosecond;rontoseconde;rs;second[c=-27];tijd;si;SI-prefix, exacte decimale verhouding.
+rontosiemens;rontosiemens;rS;siemens[c=-27];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+rontosievert;rontosievert;rSv;sievert[c=-27];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+rontosteradian;rontosteradiaal;rsr;steradian[c=-27];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+rontotesla;rontotesla;rT;tesla[c=-27];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+rontovolt;rontovolt;rV;volt[c=-27];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+rontowatt;rontowatt;rW;watt[c=-27];vermogen;si;SI-prefix, exacte decimale verhouding.
+rontoweber;rontoweber;rWb;weber[c=-27];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+second;seconde;s;;tijd;si;
+siemens;siemens;S;;elektrische_geleiding;si;
+sievert;sievert;Sv;;equivalente_dosis;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+steradian;steradiaal;sr;;vaste_hoek;si;"SI-eenheid; afgeleide dimensie elders in grootheden/fysische wetten vastleggen."
+teraampere;teraampère;TA;ampere[c=12];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+terabecquerel;terabecquerel;TBq;becquerel[c=12];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+teracandela;teracandela;Tcd;candela[c=12];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+teracoulomb;teracoulomb;TC;coulomb[c=12];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+terafarad;terafarad;TF;farad[c=12];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+teragram;teragram;Tg;gram[c=12];massa;si;SI-prefix, exacte decimale verhouding.
+teragray;teragray;TGy;gray[c=12];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+terahenry;terahenry;TH;henry[c=12];inductantie;si;SI-prefix, exacte decimale verhouding.
+terahertz;terahertz;THz;hertz[c=12];frequentie;si;SI-prefix, exacte decimale verhouding.
+terajoule;terajoule;TJ;joule[c=12];energie;si;SI-prefix, exacte decimale verhouding.
+terakatal;terakatal;Tkat;katal[c=12];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+terakelvin;terakelvin;TK;kelvin[c=12];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+teralumen;teralumen;Tlm;lumen[c=12];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+teralux;teralux;Tlx;lux[c=12];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+terameter;terameter;Tm;meter[c=12];lengte;si;SI-prefix, exacte decimale verhouding.
+teramole;teramol;Tmol;mole[c=12];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+teranewton;teranewton;TN;newton[c=12];kracht;si;SI-prefix, exacte decimale verhouding.
+teraohm;teraohm;TΩ;ohm[c=12];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+terapascal;terapascal;TPa;pascal[c=12];druk;si;SI-prefix, exacte decimale verhouding.
+teraradian;teraradiaal;Trad;radian[c=12];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+terasecond;teraseconde;Ts;second[c=12];tijd;si;SI-prefix, exacte decimale verhouding.
+terasiemens;terasiemens;TS;siemens[c=12];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+terasievert;terasievert;TSv;sievert[c=12];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+terasteradian;terasteradiaal;Tsr;steradian[c=12];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+teratesla;teratesla;TT;tesla[c=12];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+teravolt;teravolt;TV;volt[c=12];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+terawatt;terawatt;TW;watt[c=12];vermogen;si;SI-prefix, exacte decimale verhouding.
+teraweber;teraweber;TWb;weber[c=12];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+tesla;tesla;T;;magnetische_fluxdichtheid;si;
+volt;volt;V;;elektrische_spanning;si;
+watt;watt;W;;vermogen;si;
+weber;weber;Wb;;magnetische_flux;si;
+yoctoampere;yoctoampère;yA;ampere[c=-24];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+yoctobecquerel;yoctobecquerel;yBq;becquerel[c=-24];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+yoctocandela;yoctocandela;ycd;candela[c=-24];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+yoctocoulomb;yoctocoulomb;yC;coulomb[c=-24];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+yoctofarad;yoctofarad;yF;farad[c=-24];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+yoctogram;yoctogram;yg;gram[c=-24];massa;si;SI-prefix, exacte decimale verhouding.
+yoctogray;yoctogray;yGy;gray[c=-24];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+yoctohenry;yoctohenry;yH;henry[c=-24];inductantie;si;SI-prefix, exacte decimale verhouding.
+yoctohertz;yoctohertz;yHz;hertz[c=-24];frequentie;si;SI-prefix, exacte decimale verhouding.
+yoctojoule;yoctojoule;yJ;joule[c=-24];energie;si;SI-prefix, exacte decimale verhouding.
+yoctokatal;yoctokatal;ykat;katal[c=-24];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+yoctokelvin;yoctokelvin;yK;kelvin[c=-24];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+yoctolumen;yoctolumen;ylm;lumen[c=-24];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+yoctolux;yoctolux;ylx;lux[c=-24];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+yoctometer;yoctometer;ym;meter[c=-24];lengte;si;SI-prefix, exacte decimale verhouding.
+yoctomole;yoctomol;ymol;mole[c=-24];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+yoctonewton;yoctonewton;yN;newton[c=-24];kracht;si;SI-prefix, exacte decimale verhouding.
+yoctoohm;yoctoohm;yΩ;ohm[c=-24];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+yoctopascal;yoctopascal;yPa;pascal[c=-24];druk;si;SI-prefix, exacte decimale verhouding.
+yoctoradian;yoctoradiaal;yrad;radian[c=-24];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+yoctosecond;yoctoseconde;ys;second[c=-24];tijd;si;SI-prefix, exacte decimale verhouding.
+yoctosiemens;yoctosiemens;yS;siemens[c=-24];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+yoctosievert;yoctosievert;ySv;sievert[c=-24];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+yoctosteradian;yoctosteradiaal;ysr;steradian[c=-24];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+yoctotesla;yoctotesla;yT;tesla[c=-24];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+yoctovolt;yoctovolt;yV;volt[c=-24];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+yoctowatt;yoctowatt;yW;watt[c=-24];vermogen;si;SI-prefix, exacte decimale verhouding.
+yoctoweber;yoctoweber;yWb;weber[c=-24];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+yottaampere;yottaampère;YA;ampere[c=24];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+yottabecquerel;yottabecquerel;YBq;becquerel[c=24];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+yottacandela;yottacandela;Ycd;candela[c=24];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+yottacoulomb;yottacoulomb;YC;coulomb[c=24];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+yottafarad;yottafarad;YF;farad[c=24];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+yottagram;yottagram;Yg;gram[c=24];massa;si;SI-prefix, exacte decimale verhouding.
+yottagray;yottagray;YGy;gray[c=24];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+yottahenry;yottahenry;YH;henry[c=24];inductantie;si;SI-prefix, exacte decimale verhouding.
+yottahertz;yottahertz;YHz;hertz[c=24];frequentie;si;SI-prefix, exacte decimale verhouding.
+yottajoule;yottajoule;YJ;joule[c=24];energie;si;SI-prefix, exacte decimale verhouding.
+yottakatal;yottakatal;Ykat;katal[c=24];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+yottakelvin;yottakelvin;YK;kelvin[c=24];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+yottalumen;yottalumen;Ylm;lumen[c=24];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+yottalux;yottalux;Ylx;lux[c=24];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+yottameter;yottameter;Ym;meter[c=24];lengte;si;SI-prefix, exacte decimale verhouding.
+yottamole;yottamol;Ymol;mole[c=24];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+yottanewton;yottanewton;YN;newton[c=24];kracht;si;SI-prefix, exacte decimale verhouding.
+yottaohm;yottaohm;YΩ;ohm[c=24];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+yottapascal;yottapascal;YPa;pascal[c=24];druk;si;SI-prefix, exacte decimale verhouding.
+yottaradian;yottaradiaal;Yrad;radian[c=24];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+yottasecond;yottaseconde;Ys;second[c=24];tijd;si;SI-prefix, exacte decimale verhouding.
+yottasiemens;yottasiemens;YS;siemens[c=24];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+yottasievert;yottasievert;YSv;sievert[c=24];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+yottasteradian;yottasteradiaal;Ysr;steradian[c=24];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+yottatesla;yottatesla;YT;tesla[c=24];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+yottavolt;yottavolt;YV;volt[c=24];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+yottawatt;yottawatt;YW;watt[c=24];vermogen;si;SI-prefix, exacte decimale verhouding.
+yottaweber;yottaweber;YWb;weber[c=24];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+zeptoampere;zeptoampère;zA;ampere[c=-21];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+zeptobecquerel;zeptobecquerel;zBq;becquerel[c=-21];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+zeptocandela;zeptocandela;zcd;candela[c=-21];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+zeptocoulomb;zeptocoulomb;zC;coulomb[c=-21];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+zeptofarad;zeptofarad;zF;farad[c=-21];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+zeptogram;zeptogram;zg;gram[c=-21];massa;si;SI-prefix, exacte decimale verhouding.
+zeptogray;zeptogray;zGy;gray[c=-21];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+zeptohenry;zeptohenry;zH;henry[c=-21];inductantie;si;SI-prefix, exacte decimale verhouding.
+zeptohertz;zeptohertz;zHz;hertz[c=-21];frequentie;si;SI-prefix, exacte decimale verhouding.
+zeptojoule;zeptojoule;zJ;joule[c=-21];energie;si;SI-prefix, exacte decimale verhouding.
+zeptokatal;zeptokatal;zkat;katal[c=-21];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+zeptokelvin;zeptokelvin;zK;kelvin[c=-21];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+zeptolumen;zeptolumen;zlm;lumen[c=-21];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+zeptolux;zeptolux;zlx;lux[c=-21];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+zeptometer;zeptometer;zm;meter[c=-21];lengte;si;SI-prefix, exacte decimale verhouding.
+zeptomole;zeptomol;zmol;mole[c=-21];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+zeptonewton;zeptonewton;zN;newton[c=-21];kracht;si;SI-prefix, exacte decimale verhouding.
+zeptoohm;zeptoohm;zΩ;ohm[c=-21];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+zeptopascal;zeptopascal;zPa;pascal[c=-21];druk;si;SI-prefix, exacte decimale verhouding.
+zeptoradian;zeptoradiaal;zrad;radian[c=-21];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+zeptosecond;zeptoseconde;zs;second[c=-21];tijd;si;SI-prefix, exacte decimale verhouding.
+zeptosiemens;zeptosiemens;zS;siemens[c=-21];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+zeptosievert;zeptosievert;zSv;sievert[c=-21];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+zeptosteradian;zeptosteradiaal;zsr;steradian[c=-21];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+zeptotesla;zeptotesla;zT;tesla[c=-21];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+zeptovolt;zeptovolt;zV;volt[c=-21];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+zeptowatt;zeptowatt;zW;watt[c=-21];vermogen;si;SI-prefix, exacte decimale verhouding.
+zeptoweber;zeptoweber;zWb;weber[c=-21];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+zettaampere;zettaampère;ZA;ampere[c=21];elektrische_stroom;si;SI-prefix, exacte decimale verhouding.
+zettabecquerel;zettabecquerel;ZBq;becquerel[c=21];radioactiviteit;si;SI-prefix, exacte decimale verhouding.
+zettacandela;zettacandela;Zcd;candela[c=21];lichtsterkte;si;SI-prefix, exacte decimale verhouding.
+zettacoulomb;zettacoulomb;ZC;coulomb[c=21];elektrische_lading;si;SI-prefix, exacte decimale verhouding.
+zettafarad;zettafarad;ZF;farad[c=21];elektrische_capaciteit;si;SI-prefix, exacte decimale verhouding.
+zettagram;zettagram;Zg;gram[c=21];massa;si;SI-prefix, exacte decimale verhouding.
+zettagray;zettagray;ZGy;gray[c=21];geabsorbeerde_dosis;si;SI-prefix, exacte decimale verhouding.
+zettahenry;zettahenry;ZH;henry[c=21];inductantie;si;SI-prefix, exacte decimale verhouding.
+zettahertz;zettahertz;ZHz;hertz[c=21];frequentie;si;SI-prefix, exacte decimale verhouding.
+zettajoule;zettajoule;ZJ;joule[c=21];energie;si;SI-prefix, exacte decimale verhouding.
+zettakatal;zettakatal;Zkat;katal[c=21];katalytische_activiteit;si;SI-prefix, exacte decimale verhouding.
+zettakelvin;zettakelvin;ZK;kelvin[c=21];thermodynamische_temperatuur;si;SI-prefix, exacte decimale verhouding.
+zettalumen;zettalumen;Zlm;lumen[c=21];lichtstroom;si;SI-prefix, exacte decimale verhouding.
+zettalux;zettalux;Zlx;lux[c=21];verlichtingssterkte;si;SI-prefix, exacte decimale verhouding.
+zettameter;zettameter;Zm;meter[c=21];lengte;si;SI-prefix, exacte decimale verhouding.
+zettamole;zettamol;Zmol;mole[c=21];hoeveelheid_stof;si;SI-prefix, exacte decimale verhouding.
+zettanewton;zettanewton;ZN;newton[c=21];kracht;si;SI-prefix, exacte decimale verhouding.
+zettaohm;zettaohm;ZΩ;ohm[c=21];elektrische_weerstand;si;SI-prefix, exacte decimale verhouding.
+zettapascal;zettapascal;ZPa;pascal[c=21];druk;si;SI-prefix, exacte decimale verhouding.
+zettaradian;zettaradiaal;Zrad;radian[c=21];vlakke_hoek;si;SI-prefix, exacte decimale verhouding.
+zettasecond;zettaseconde;Zs;second[c=21];tijd;si;SI-prefix, exacte decimale verhouding.
+zettasiemens;zettasiemens;ZS;siemens[c=21];elektrische_geleiding;si;SI-prefix, exacte decimale verhouding.
+zettasievert;zettasievert;ZSv;sievert[c=21];equivalente_dosis;si;SI-prefix, exacte decimale verhouding.
+zettasteradian;zettasteradiaal;Zsr;steradian[c=21];vaste_hoek;si;SI-prefix, exacte decimale verhouding.
+zettatesla;zettatesla;ZT;tesla[c=21];magnetische_fluxdichtheid;si;SI-prefix, exacte decimale verhouding.
+zettavolt;zettavolt;ZV;volt[c=21];elektrische_spanning;si;SI-prefix, exacte decimale verhouding.
+zettawatt;zettawatt;ZW;watt[c=21];vermogen;si;SI-prefix, exacte decimale verhouding.
+zettaweber;zettaweber;ZWb;weber[c=21];magnetische_flux;si;SI-prefix, exacte decimale verhouding.
+are;are;a;decameter[]^2;oppervlakte;si_toegelaten;
+attoliter;attoliter;aL;liter[c=-18];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+attotonne;attoton;at;tonne[c=-18];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+centiliter;centiliter;cL;liter[c=-2];volume;si_toegelaten;
+centitonne;centiton;ct;tonne[c=-2];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+day;dag;d;hour[a=24];tijd;si_toegelaten;
+decaliter;decaliter;daL;liter[c=1];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+decatonne;decaton;dat;tonne[c=1];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+deciliter;deciliter;dL;liter[c=-1];volume;si_toegelaten;
+decitonne;deciton;dt;tonne[c=-1];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+exaliter;exaliter;EL;liter[c=18];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+exatonne;exaton;Et;tonne[c=18];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+femtoliter;femtoliter;fL;liter[c=-15];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+femtotonne;femtoton;ft;tonne[c=-15];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+gigaliter;gigaliter;GL;liter[c=9];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+gigatonne;gigaton;Gt;tonne[c=9];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+hectare;hectare;ha;are[a=100];oppervlakte;si_toegelaten;
+hectoliter;hectoliter;hL;liter[c=2];volume;si_toegelaten;
+hectotonne;hectoton;ht;tonne[c=2];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+hour;uur;h;minute[a=60];tijd;si_toegelaten;
+kiloliter;kiloliter;kL;liter[c=3];volume;si_toegelaten;
+kilotonne;kiloton;kt;tonne[c=3];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+liter;liter;L;decimeter[]^3;volume;si_toegelaten;
+megaliter;megaliter;ML;liter[c=6];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+megatonne;megaton;Mt;tonne[c=6];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+microliter;microliter;µL;liter[c=-6];volume;si_toegelaten;
+microtonne;microton;µt;tonne[c=-6];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+milliliter;milliliter;mL;liter[c=-3];volume;si_toegelaten;
+millitonne;milliton;mt;tonne[c=-3];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+minute;minuut;min;second[a=60];tijd;si_toegelaten;
+nanoliter;nanoliter;nL;liter[c=-9];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+nanotonne;nanoton;nt;tonne[c=-9];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+nautical_mile;internationale zeemijl;nmi;meter[a=1852];lengte;si_toegelaten;
+petaliter;petaliter;PL;liter[c=15];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+petatonne;petaton;Pt;tonne[c=15];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+picoliter;picoliter;pL;liter[c=-12];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+picotonne;picoton;pt;tonne[c=-12];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+quectoliter;quectoliter;qL;liter[c=-30];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+quectotonne;quectoton;qt;tonne[c=-30];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+quettaliter;quettaliter;QL;liter[c=30];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+quettatonne;quettaton;Qt;tonne[c=30];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+ronnaliter;ronnaliter;RL;liter[c=27];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+ronnatonne;ronnaton;Rt;tonne[c=27];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+rontoliter;rontoliter;rL;liter[c=-27];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+rontotonne;rontoton;rt;tonne[c=-27];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+teraliter;teraliter;TL;liter[c=12];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+teratonne;teraton;Tt;tonne[c=12];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+tonne;ton;t;kilogram[c=3];massa;si_toegelaten;
+yoctoliter;yoctoliter;yL;liter[c=-24];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+yoctotonne;yoctoton;yt;tonne[c=-24];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+yottaliter;yottaliter;YL;liter[c=24];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+yottatonne;yottaton;Yt;tonne[c=24];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+zeptoliter;zeptoliter;zL;liter[c=-21];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+zeptotonne;zeptoton;zt;tonne[c=-21];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+zettaliter;zettaliter;ZL;liter[c=21];volume;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+zettatonne;zettaton;Zt;tonne[c=21];massa;si_toegelaten;Decimale prefix op niet-SI-eenheid die voor gebruik met SI is toegelaten.
+angstrom;ångström;Å;meter[c=-10];lengte;niet_si;
+arcminute;boogminuut;′;degree_angle[b=60];vlakke_hoek;niet_si;
+arcsecond;boogseconde;″;arcminute[b=60];vlakke_hoek;niet_si;
+atmosphere;standaardatmosfeer;atm;pascal[a=101325];druk;niet_si;
+atomic_mass_unit;atomaire massa-eenheid;u;dalton[];massa;niet_si;
+bar;bar;bar;pascal[c=5];druk;niet_si;
+calorie_it;international table calorie;cal IT;joule[a=41868,b=10000];energie;niet_si;
+calorie_thermochemical;thermochemical calorie;cal th;joule[a=4184,b=1000];energie;niet_si;
+dalton;dalton;Da;kilogram[a=166053906660,c=-38,exact=false];massa;niet_si;
+degree_angle;booggraad;°;radian[a=3141592653589793,b=180000000000000000,exact=false];vlakke_hoek;niet_si;
+electronvolt;elektronvolt;eV;joule[a=1602176634,c=-28];energie;niet_si;
+fermi;fermi;fm;femtometer[];lengte;niet_si;
+gradian;gon;gon;turn[b=400];vlakke_hoek;niet_si;
+kilocalorie;thermochemical kilocalorie;kcal;calorie_thermochemical[c=3];energie;niet_si;
+kilowatt_hour;kilowattuur;kWh;watt_hour[c=3];energie;niet_si;
+knot;knoop;kn;nautical_mile[]/hour[];snelheid;niet_si;
+micron;micron;micron;micrometer[];lengte;niet_si;
+millibar;millibar;mbar;bar[c=-3];druk;niet_si;
+mmhg;conventionele millimeter kwik;mmHg;pascal[a=133322387415,b=1000000000,exact=false];druk;niet_si;
+torr;torr;Torr;atmosphere[b=760];druk;niet_si;
+turn;omwenteling;turn;degree_angle[a=360];vlakke_hoek;niet_si;
+watt_hour;wattuur;Wh;watt[]*hour[];energie;niet_si;
+week;week;wk;day[a=7];tijd;niet_si;
+acre;acre;ac;furlong[]*chain[];oppervlakte;imperial;
+acre_foot;acre-foot;ac ft;acre[]*foot[];volume;imperial;
+acre_inch;acre-inch;ac in;acre[]*inch[];volume;imperial;
+apothecary_dram;apothecary dram;dr ap;apothecary_ounce[b=8];massa;imperial;
+apothecary_ounce;apothecary ounce;oz ap;troy_ounce[];massa;imperial;
+apothecary_pound;apothecary pound;lb ap;troy_pound[];massa;imperial;
+assay_ton;assay ton (US);AT;gram[a=29166667,b=1000000,exact=false];massa;imperial;
+barleycorn;barleycorn;barleycorn;inch[b=3];lengte;imperial;
+board_foot;board foot;bd ft;square_foot[]*inch[];volume;imperial;
+bolt_cloth;bolt of cloth;bolt;yard[a=40];lengte;imperial;Historische of contextafhankelijke conventie.
+btu_it;British thermal unit (IT);BTU IT;joule[a=105505585262,b=100000000,exact=false];energie;imperial;
+bushel_imperial;imperial bushel;bu imp;imperial_gallon[a=8];volume;imperial;
+cable;cable length (100 fathoms);cable;fathom[a=100];lengte;imperial;Historische of contextafhankelijke conventie.
+carat;metric carat;ct;gram[b=5];massa;imperial;
+chain;Gunter chain;ch;yard[a=22];lengte;imperial;
+chaldron;chaldron (coal, historical);chaldron;quarter_imperial[a=9,b=2];volume;imperial;
+cord;cord;cord;cubic_foot[a=128];volume;imperial;
+cubic_foot;cubic foot;ft³;foot[]*foot[]*foot[];volume;imperial;
+cubic_inch;cubic inch;in³;inch[]*inch[]*inch[];volume;imperial;
+cubic_mile;cubic mile;mi³;mile[]*mile[]*mile[];volume;imperial;
+cubic_yard;cubic yard;yd³;yard[]*yard[]*yard[];volume;imperial;
+cubit;cubit;cubit;inch[a=18];lengte;imperial;
+digit;digit;digit;inch[a=3,b=4];lengte;imperial;
+dram_mass;avoirdupois dram;dr;ounce_mass[b=16];massa;imperial;
+ell;English ell;ell;inch[a=45];lengte;imperial;Historische of contextafhankelijke conventie.
+face_cord;face cord (4 ft logs);face cord;cord[b=3];volume;imperial;
+fathom;fathom;ftm;yard[a=2];lengte;imperial;
+finger;finger;finger;inch[a=7,b=8];lengte;imperial;Historische of contextafhankelijke conventie.
+foot;foot;ft;inch[a=12];lengte;imperial;
+fortnight;fortnight;fn;week[a=2];tijd;imperial;
+furlong;furlong;fur;chain[a=10];lengte;imperial;
+grain;grain;gr;pound_mass[a=1,b=7000];massa;imperial;
+hand;hand;hh;inch[a=4];lengte;imperial;
+homestead;homestead;homestead;acre[a=160];oppervlakte;imperial;
+horsepower_mechanical;mechanical horsepower;hp;watt[a=74569987158227,b=100000000000,exact=false];vermogen;imperial;
+hundredweight_imperial;long hundredweight;cwt imp;stone[a=8];massa;imperial;
+imperial_barrel;imperial beer barrel;bbl imp;imperial_gallon[a=36];volume;imperial;
+imperial_firkin;imperial firkin;firkin;imperial_barrel[b=4];volume;imperial;
+imperial_fluid_dram;imperial fluid dram;fl dr imp;imperial_fluid_ounce[b=8];volume;imperial;
+imperial_fluid_ounce;imperial fluid ounce;fl oz imp;imperial_pint[b=20];volume;imperial;
+imperial_gallon;imperial gallon;gal imp;liter[a=454609,b=100000];volume;imperial;
+imperial_gill;imperial gill;gi imp;imperial_pint[b=4];volume;imperial;
+imperial_hogshead;imperial hogshead (beer);hhd imp;imperial_barrel[a=3,b=2];volume;imperial;
+imperial_kilderkin;imperial kilderkin;kilderkin;imperial_barrel[b=2];volume;imperial;
+imperial_minim;imperial minim;min imp;imperial_fluid_dram[b=60];volume;imperial;
+imperial_pint;imperial pint;pt imp;imperial_quart[b=2];volume;imperial;
+imperial_quart;imperial quart;qt imp;imperial_gallon[b=4];volume;imperial;
+imperial_tun;imperial tun (beer);tun imp;imperial_barrel[a=6];volume;imperial;
+inch;inch;in;meter[a=254,c=-4];lengte;imperial;
+kip_force;kip-force;kip;pound_force[a=1000];kracht;imperial;
+league;land league;lea;mile[a=3];lengte;imperial;
+line;line;line;inch[b=12];lengte;imperial;
+link;Gunter link;li;chain[b=100];lengte;imperial;
+long_ton;long ton;ton imp;hundredweight_imperial[a=20];massa;imperial;
+mile;statute mile;mi;furlong[a=8];lengte;imperial;
+nail;nail;nail;inch[a=9,b=4];lengte;imperial;Historische of contextafhankelijke conventie.
+nautical_cable;international cable length;cable nmi;nautical_mile[b=10];lengte;imperial;
+nautical_league;nautical league;nlea;nautical_mile[a=3];lengte;imperial;
+ounce_mass;avoirdupois ounce;oz;pound_mass[b=16];massa;imperial;
+palm;palm;palm;inch[a=3];lengte;imperial;
+peck_imperial;imperial peck;pk imp;bushel_imperial[b=4];volume;imperial;
+pennyweight;pennyweight;dwt;grain[a=24];massa;imperial;
+perch_area;perch (area);perch;square_rod[];oppervlakte;imperial;
+pica;pica;pc;point[a=12];lengte;imperial;
+point;typografisch punt;pt;inch[b=72];lengte;imperial;
+point_carat;carat point;pt ct;carat[b=100];massa;imperial;
+poppyseed;poppyseed;poppyseed;inch[b=12];lengte;imperial;Historische of contextafhankelijke conventie.
+pound_force;pound-force;lbf;newton[a=44482216152605,c=-13];kracht;imperial;
+pound_mass;avoirdupois pound;lb;kilogram[a=45359237,c=-8];massa;imperial;
+psi;pound-force per square inch;psi;pound_force[]/square_inch[];druk;imperial;
+quarter_imperial;imperial quarter;qr imp;bushel_imperial[a=8];volume;imperial;
+quarter_mass;quarter (weight);qr;stone[a=2];massa;imperial;
+quarter_section;quarter section;quarter section;section[b=4];oppervlakte;imperial;
+register_ton;register ton;RT;cubic_foot[a=100];volume;imperial;
+rod;rod / pole / perch;rd;yard[a=11,b=2];lengte;imperial;
+rood;rood;rood;acre[b=4];oppervlakte;imperial;
+rope;rope (length);rope;foot[a=20];lengte;imperial;Historische of contextafhankelijke conventie.
+scruple;scruple;s ap;apothecary_dram[b=3];massa;imperial;
+section;section;section;square_mile[];oppervlakte;imperial;
+shaftment;shaftment;shaftment;inch[a=6];lengte;imperial;
+shipping_ton;shipping ton;ship ton;cubic_foot[a=40];volume;imperial;
+skein;skein (cotton);skein;yard[a=840];lengte;imperial;Historische of contextafhankelijke conventie.
+slug;slug;slug;pound_mass[a=32174049,b=1000000,exact=false];massa;imperial;
+span;span;span;inch[a=9];lengte;imperial;
+square_chain;square chain;ch²;chain[]*chain[];oppervlakte;imperial;
+square_foot;square foot;ft²;foot[]*foot[];oppervlakte;imperial;
+square_inch;square inch;in²;inch[]*inch[];oppervlakte;imperial;
+square_mile;square mile;mi²;mile[]*mile[];oppervlakte;imperial;
+square_rod;square rod;rd²;rod[]*rod[];oppervlakte;imperial;
+square_yard;square yard;yd²;yard[]*yard[];oppervlakte;imperial;
+stone;stone;st;pound_mass[a=14];massa;imperial;
+thou;thou / mil;thou;inch[b=1000];lengte;imperial;
+township;survey township;township;square_mile[a=36];oppervlakte;imperial;
+troy_mark;troy mark;mark t;troy_ounce[a=8];massa;imperial;
+troy_ounce;troy ounce;oz t;grain[a=480];massa;imperial;
+troy_pound;troy pound;lb t;troy_ounce[a=12];massa;imperial;
+twip;twip;twip;inch[b=1440];lengte;imperial;
+yard;yard;yd;foot[a=3];lengte;imperial;
+short_hundredweight;short hundredweight;cwt US;pound_mass[a=100];massa;us_customary;
+short_ton;short ton;ton US;short_hundredweight[a=20];massa;us_customary;
+therm_us;US therm;therm US;btu_it[a=100000];energie;us_customary;
+us_barrel_beer;US beer barrel;bbl beer;us_gallon[a=31];volume;us_customary;
+us_barrel_oil;US petroleum barrel;bbl oil;us_gallon[a=42];volume;us_customary;
+us_cup;US customary cup;cup US;us_pint[b=2];volume;us_customary;
+us_dry_barrel;US dry barrel;bbl dry US;us_dry_bushel[a=105,b=32];volume;us_customary;
+us_dry_bushel;US dry bushel;bu US;cubic_inch[a=215042,b=100];volume;us_customary;
+us_dry_gallon;US dry gallon;gal dry US;us_dry_bushel[b=8];volume;us_customary;
+us_dry_peck;US dry peck;pk US;us_dry_bushel[b=4];volume;us_customary;
+us_dry_pint;US dry pint;pt dry US;us_dry_quart[b=2];volume;us_customary;
+us_dry_quart;US dry quart;qt dry US;us_dry_gallon[b=4];volume;us_customary;
+us_fluid_dram;US fluid dram;fl dr US;us_fluid_ounce[b=8];volume;us_customary;
+us_fluid_ounce;US fluid ounce;fl oz US;us_gallon[b=128];volume;us_customary;
+us_gallon;US liquid gallon;gal US;cubic_inch[a=231];volume;us_customary;
+us_gill;US gill;gi US;us_pint[b=4];volume;us_customary;
+us_hogshead;US hogshead;hhd US;us_gallon[a=63];volume;us_customary;
+us_minim;US minim;min US;us_fluid_dram[b=60];volume;us_customary;
+us_pint;US liquid pint;pt US;us_quart[b=2];volume;us_customary;
+us_quart;US liquid quart;qt US;us_gallon[b=4];volume;us_customary;
+us_tablespoon;US tablespoon;tbsp US;us_fluid_ounce[b=2];volume;us_customary;
+us_teaspoon;US teaspoon;tsp US;us_tablespoon[b=3];volume;us_customary;
+square_survey_foot;square US survey foot;ft² US;survey_foot[]*survey_foot[];oppervlakte;us_survey;
+survey_acre;US survey acre;ac US;survey_furlong[]*survey_chain[];oppervlakte;us_survey;
+survey_chain;US survey chain;ch US;survey_foot[a=66];lengte;us_survey;
+survey_foot;US survey foot (historisch);ft US;meter[a=1200,b=3937];lengte;us_survey;
+survey_furlong;US survey furlong;fur US;survey_chain[a=10];lengte;us_survey;
+survey_link;US survey link;li US;survey_chain[b=100];lengte;us_survey;
+survey_mile;US survey mile;mi US;survey_foot[a=5280];lengte;us_survey;
+brugse_boterpond;Brugse Vrije boterpond;boterpond BV;kilogram[a=436449,c=-6,exact=false];boter_massa;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+brugse_dubbele_hoet_koren;dubbele hoet koren;2 hoet Brugge;brugse_hoet_koren[a=2];koren_volume;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_duim;Brugse duim (reconstructie);duim Brugge;brugse_voet[b=12];lengte;Brugse_vrije;"Afgeleide of voorlopige reconstructie; historische verhouding verifiëren."
+brugse_el;Brugse Vrije el;el BV;meter[a=7,c=-1,exact=false];lengte;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+brugse_gemet;Brugs gemet;gemet Brugge;brugse_lijn[a=3];oppervlakte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_half_gemet;half Brugs gemet;½ gemet Brugge;brugse_gemet[b=2];oppervlakte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_halve_el;halve Brugse el;½ el Brugge;brugse_el[b=2];lengte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_halve_hoet_koren;halve hoet koren;½ hoet Brugge;brugse_hoet_koren[b=2];koren_volume;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_halve_pint;halve Brugse pint;½ pint Brugge;brugse_pint_vloeistof[b=2];vloeistofvolume;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_halve_pond;half Brugs pond;½ pond Brugge;brugse_pond[b=2];massa;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_halve_roede;halve Brugse roede;½ roede Brugge;brugse_roede[b=2];lengte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_halve_stoop;halve Brugse stoop;½ stoop Brugge;brugse_stoop_vloeistof[b=2];vloeistofvolume;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_hoet_haver;Brugse Vrije hoet voor haver;hoet haver BV;cubic_meter[a=19856,c=-5,exact=false];haver_volume;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+brugse_hoet_koren;Brugse Vrije hoet voor koren;hoet koren BV;cubic_meter[a=172,c=-3,exact=false];koren_volume;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+brugse_kan;Brugse kan (voorlopige gelijkstelling);kan Brugge;brugse_pot_vloeistof[];vloeistofvolume;Brugse_vrije;"Afgeleide of voorlopige reconstructie; historische verhouding verifiëren."
+brugse_kubieke_voet;Brugse kubieke voet;voet³ Brugge;brugse_voet[]*brugse_voet[]*brugse_voet[];volume;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_kwart_el;kwart Brugse el;¼ el Brugge;brugse_el[b=4];lengte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_kwart_gemet;kwart Brugs gemet;¼ gemet Brugge;brugse_gemet[b=4];oppervlakte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_lijn;Brugse lijn (landmaat);lijn Brugge;brugse_vierkante_roede[a=100];oppervlakte;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_lood;Brugs lood (reconstructie);lood Brugge;brugse_pond[b=32];massa;Brugse_vrije;"Afgeleide of voorlopige reconstructie; historische verhouding verifiëren."
+brugse_maat_koren;maat koren;maat BV;brugse_hoet_koren[b=4];koren_volume;Brugse_vrije;"Exact 1/4 hoet. Historische reconstructie; plaats en periode controleren."
+brugse_ons;Brugs ons (reconstructie);ons Brugge;brugse_pond[b=16];massa;Brugse_vrije;"Afgeleide of voorlopige reconstructie; historische verhouding verifiëren."
+brugse_pint_vloeistof;Brugse Vrije pint;pint BV;cubic_meter[a=5468,c=-7,exact=false];vloeistofvolume;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+brugse_pond;Brugse Vrije pond;pond BV;kilogram[a=4639,c=-4,exact=false];massa;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+brugse_pot_vloeistof;Brugse Vrije pot;pot BV;brugse_pint_vloeistof[a=2];vloeistofvolume;Brugse_vrije;"Exact 2 pinten. Historische reconstructie; plaats en periode controleren."
+brugse_quart_pond;kwart Brugs pond;¼ pond Brugge;brugse_pond[b=4];massa;Brugse_vrije;"Afgeleide land- of handelsmaat; lokale toepassing controleren."
+brugse_roede;Brugse Vrije roede;roede BV;brugse_voet[a=14];lengte;Brugse_vrije;"Exact 14 voeten. Historische reconstructie; plaats en periode controleren."
+brugse_spint_koren;spint koren;spint BV;brugse_hoet_koren[b=32];koren_volume;Brugse_vrije;"Exact 1/32 hoet. Historische reconstructie; plaats en periode controleren."
+brugse_stoop_vloeistof;Brugse Vrije stoop;stoop BV;brugse_pint_vloeistof[a=4];vloeistofvolume;Brugse_vrije;"Exact 4 pinten. Historische reconstructie; plaats en periode controleren."
+brugse_taille;Brugse Vrije taille;taille BV;brugse_el[b=16];lengte;Brugse_vrije;"Exact 1/16 el. Historische reconstructie; plaats en periode controleren."
+brugse_vierendeel_koren;vierendeel koren;vierendeel BV;brugse_hoet_koren[b=16];koren_volume;Brugse_vrije;"Exact 1/16 hoet. Historische reconstructie; plaats en periode controleren."
+brugse_vierkante_roede;Brugse vierkante roede;roede² Brugge;brugse_roede[]*brugse_roede[];oppervlakte;Brugse_vrije;"Brugse landmaat; circa 14,75 m² volgens historische landmatentabel."
+brugse_vierkante_voet;Brugse vierkante voet;voet² Brugge;brugse_voet[]*brugse_voet[];oppervlakte;Brugse_vrije;"Afgeleide of voorlopige reconstructie; historische verhouding verifiëren."
+brugse_voet;Brugse Vrije voet;voet BV;meter[a=2743,c=-4,exact=false];lengte;Brugse_vrije;"Metrische reconstructie. Historische reconstructie; plaats en periode controleren."
+astronomical_unit;astronomische eenheid;au;meter[a=149597870700];lengte;astronomie;
+julian_year;Juliaans jaar;a;day[a=36525,b=100];tijd;astronomie;
+light_minute;lichtminuut;lm light;light_second[a=60];lengte;astronomie;
+light_second;lichtseconde;ls;meter[a=299792458];lengte;astronomie;
+light_year;lichtjaar (Juliaans);ly;light_second[]*julian_year[]/second[];lengte;astronomie;
+parsec;parsec;pc astro;astronomical_unit[a=206264806,b=1000,exact=false];lengte;astronomie;
+shackle;shackle;sh;fathom[a=15];lengte;imperial;
+shot;shot;shot;shackle[];lengte;imperial;
+shackle_royal_navy_old;Royal Navy shackle;sh RN;fathom[a=25,b=2];lengte;imperial;
